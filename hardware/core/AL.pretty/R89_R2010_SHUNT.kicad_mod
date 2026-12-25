@@ -1,0 +1,14 @@
+(footprint
+"R89_R2010_SHUNT"
+(version 20241229)
+(generator "AeroLights")
+(layer "F.Cu")
+(descr "FOJAN FRL2010FR330TS 0.33R 2010 body, engineering land 1.5x2.6")
+(property "Reference" "REF**" (at 0 0) (layer "F.Fab") (hide yes) (effects (font (size .5 .5) (thickness .08))))
+(property "Value" "R89_R2010_SHUNT" (at 0 0) (layer "F.Fab") (hide yes) (effects (font (size .5 .5) (thickness .08))))
+(attr smd)
+(fp_rect (start -2.6 -1.35) (end 2.6 1.35) (stroke (width .06) (type default)) (fill no) (layer "F.Fab"))
+(fp_rect (start -3.25 -1.575) (end 3.25 1.575) (stroke (width .06) (type default)) (fill no) (layer "F.CrtYd"))
+(pad "1" smd roundrect (at -2.15 0 0) (size 1.5 2.6) (layers "F.Cu" "F.Paste" "F.Mask") (roundrect_rratio 0.17))
+(pad "2" smd roundrect (at 2.15 0 0) (size 1.5 2.6) (layers "F.Cu" "F.Paste" "F.Mask") (roundrect_rratio 0.17))
+)

@@ -1,0 +1,15 @@
+(footprint
+"ROHM_VMT3_RUM"
+(version 20240108)
+(generator "AeroLights")
+(layer "F.Cu")
+(property "Reference" "REF**" (at 0 0) (layer "F.Fab") (effects (font (size 0.48 0.48) (thickness 0.075))))
+(property "Value" "ROHM_VMT3_RUM" (at 0 0) (layer "F.Fab") hide (effects (font (size 0.48 0.48) (thickness 0.075))))
+(attr smd)
+(descr "ROHM VMT3 SOT723 p10: vendor terminal zones NOT an OEM land pattern; this is the trial IPC-like land, subject to supplier paste/courtyard approval. 1=G,2=S,3=D.")
+(fp_rect (start -0.65 -0.65) (end 0.65 0.65) (stroke (width .06) (type default)) (fill no) (layer "F.Fab"))
+(fp_rect (start -0.9 -0.9) (end 0.9 0.9) (stroke (width .06) (type default)) (fill no) (layer "F.CrtYd"))
+(pad "1" smd roundrect (at -0.4 0.51) (size 0.37 0.52) (layers "F.Cu" "F.Paste" "F.Mask") (uuid "a7fbc909-ea52-5757-aa7e-a57d6b1aab29") (roundrect_rratio 0.135135))
+(pad "2" smd roundrect (at 0.4 0.51) (size 0.37 0.52) (layers "F.Cu" "F.Paste" "F.Mask") (uuid "16a3e0bd-71b8-5ffc-a171-2aa712e034a0") (roundrect_rratio 0.135135))
+(pad "3" smd roundrect (at 0 -0.51) (size 0.47 0.52) (layers "F.Cu" "F.Paste" "F.Mask") (uuid "7a994566-412a-5a55-ab99-e283604f6b77") (roundrect_rratio 0.106383))
+)

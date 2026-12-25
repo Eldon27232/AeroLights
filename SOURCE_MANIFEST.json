@@ -1,13 +1,222 @@
 {
   "project": "AeroLights D5",
   "revision": "R93AF",
-  "publication_scope": "partial non-commercial source-available snapshot",
+  "publication_scope": "full integrated R93AF core PCB and R90A1 A/B decorative layout/CAM source-available release; third-party rights not relicensed; full assembly and software excluded",
   "original_full_engineering_archive_sha256": "9cdbcc5b7c4727ed763b6ebafce694b622846ef3ab15d2f2ef466a7f170aaf6d",
   "withheld_exact_core_pcb_sha256": "d9da91620c486eb2d986621830e7b428e7670638bd5a0b674bc0e58bf5f75343",
   "frame_wkt_count": 30,
   "frame_recipe_original_frame_boolean_sequence_unmodified": true,
   "frame_isolated_recipe_static_inputs_verified": true,
   "frame_isolated_recipe_fresh_cold_run": false,
+  "source_core_pcb_sha256": "d9da91620c486eb2d986621830e7b428e7670638bd5a0b674bc0e58bf5f75343",
+  "actual_referenced_footprints": 50,
+  "native_decoration_projects": {
+    "AeroLights_饰板_R90A1_A.epro2": "9814c4e0be13cd1d27d61280caac3c9be70addb85721b7ece30f9646af76369c",
+    "AeroLights_饰板_R90A1_B.epro2": "d391e114cde7977f004065431e7caec95e2aba71e98af070e61ae88fa0ce99ed"
+  },
+  "original_cam_archives": [
+    {
+      "archive": "hardware/manufacturing/core/Gerber.zip",
+      "archive_sha256": "1b6ee84e395daad4e993e070bc73ba049f3565eaf3a49d1f0bc6c7fd7073d63f",
+      "files": 14,
+      "members": [
+        {
+          "file": "AeroLights-B_Cu.gbl",
+          "bytes": 372682,
+          "sha256": "3ebb456840bce403112e3dd68445bd5d576af4f74062efc2540851fb8f0b7135"
+        },
+        {
+          "file": "AeroLights-B_Mask.gbs",
+          "bytes": 20250,
+          "sha256": "80e9748a5d17c5a6eec9c189edceca94fcfcf2140b2f99f61bf0138ce29f6ff2"
+        },
+        {
+          "file": "AeroLights-b_paste.gbp",
+          "bytes": 9449,
+          "sha256": "e0a6ecff4370036e87a9b261678961ea336f6dbe1599e408c3f5dbb1d1028a17"
+        },
+        {
+          "file": "AeroLights-b_silkscreen.gbo",
+          "bytes": 471,
+          "sha256": "709fb9809bec8bb3ad9877df5b7e3dfe8cf6f13304571d585f7a0b3e43cda843"
+        },
+        {
+          "file": "AeroLights-Edge_Cuts.gm1",
+          "bytes": 5227,
+          "sha256": "d1e53a4d7184e93389322ce089fc37fe59592b8705422e03d563b0d7b6c63f76"
+        },
+        {
+          "file": "AeroLights-F_Cu.gtl",
+          "bytes": 553109,
+          "sha256": "3726b4c2b2a3590fc4a09546abfe799224d34cb840aa1cb1a74b32ea31904369"
+        },
+        {
+          "file": "AeroLights-F_Mask.gts",
+          "bytes": 42391,
+          "sha256": "06f1f80c91c4fc6adec46875f26c6a68c06c38aeb7c093faace5b41ebfa46fd5"
+        },
+        {
+          "file": "AeroLights-f_paste.gtp",
+          "bytes": 28590,
+          "sha256": "ab9f2c0a609b585b4378c35ef1e2bd9a51ae276a0099d952006dcaa03abe34cc"
+        },
+        {
+          "file": "AeroLights-f_silkscreen.gto",
+          "bytes": 1076,
+          "sha256": "5ddae6f8697c6e50aff34863097fdab97edf7f88909ae7c821fb401c12a5c4f9"
+        },
+        {
+          "file": "AeroLights-In1_Cu.g1",
+          "bytes": 394401,
+          "sha256": "2460f33a5d512bf58f55f53cf1bb3928404dfb54fc7ff3e9c5680937edbe1ee5"
+        },
+        {
+          "file": "AeroLights-In2_Cu.g2",
+          "bytes": 15702,
+          "sha256": "4dfbb0fc9ea1f5e7dc1589261dfd8ca1743517826efc518543b2832e19d5e37b"
+        },
+        {
+          "file": "AeroLights-job.gbrjob",
+          "bytes": 3895,
+          "sha256": "98c3ea5203e2b392390f43b8ed7fe05edd52f95db90f074f1d43170ca3ce87be"
+        },
+        {
+          "file": "AeroLights-NPTH.drl",
+          "bytes": 276,
+          "sha256": "91271cb6bc22c3cb007013db94b4773e667226c36c72f157b8e57e46e7095726"
+        },
+        {
+          "file": "AeroLights-PTH.drl",
+          "bytes": 6899,
+          "sha256": "0f6430e44cbdd47ca81ae10837fbc8ae2ab08f1308cd6642364132290e2434a2"
+        }
+      ]
+    },
+    {
+      "archive": "hardware/manufacturing/decoration/A/AeroLights_饰板_R90A1_A_Gerber.zip",
+      "archive_sha256": "919ac85e9ce19d907de8d8d468278bd9ab8f65170fc2d310e3f4595d204005a9",
+      "files": 11,
+      "members": [
+        {
+          "file": "Gerber_TopLayer.GTL",
+          "bytes": 830840,
+          "sha256": "6dcb6f7d8e50159793263df0f9d8cd5844b594dc2facf4eec09fa56cbcf1095d"
+        },
+        {
+          "file": "Gerber_BottomLayer.GBL",
+          "bytes": 833070,
+          "sha256": "0a5c0922f0014abd317e10f0fa8489e35c5626490a64b5787bd2434f72c37b8e"
+        },
+        {
+          "file": "Gerber_TopSilkscreenLayer.GTO",
+          "bytes": 628,
+          "sha256": "83b33f0b6d4e9a1f298fd5b3388b93845ec829061b10c93870adc49372898e44"
+        },
+        {
+          "file": "Gerber_BottomSilkscreenLayer.GBO",
+          "bytes": 631,
+          "sha256": "91b1fc405b994a92467aef0d0537f0f0a1832dd09710c18d0c9ede6c0f5f3d4c"
+        },
+        {
+          "file": "Gerber_TopSolderMaskLayer.GTS",
+          "bytes": 819997,
+          "sha256": "965ff1bced475a4f353ca8672a832194aa48cfe354d396c36e2c7a8cb8a22997"
+        },
+        {
+          "file": "Gerber_BottomSolderMaskLayer.GBS",
+          "bytes": 822541,
+          "sha256": "e7316da702b6bc6d236bbf446f6d42e0ac4a3badecfa1abd1530d8c41b46ca31"
+        },
+        {
+          "file": "Gerber_BoardOutlineLayer.GKO",
+          "bytes": 869,
+          "sha256": "e4320ade65b2f2a9f11239a63812bb919d647abbabd61724088434d4dd64ede8"
+        },
+        {
+          "file": "Gerber_DrillDrawingLayer.GDD",
+          "bytes": 58486,
+          "sha256": "fb58ec8d9e4ed81c099289430b8b947ec92f0649b04e9922048a5fa3dbf3ea60"
+        },
+        {
+          "file": "Drill_NPTH_Through.DRL",
+          "bytes": 841,
+          "sha256": "c7ded51367c29c1e791cbd486c42e4c5352d52a2dd284da7d87a31f949b20e1b"
+        },
+        {
+          "file": "FlyingProbeTesting.json",
+          "bytes": 369,
+          "sha256": "524ca48b264a8aa3e92efa3c72e510a4dbcc434933471adb4f5342fe3de7f253"
+        },
+        {
+          "file": "PCB下单必读.txt",
+          "bytes": 94,
+          "sha256": "dcb3ee1c645c17a009d70726ad9ab708b68a074556fabcf75a4a059d3b43ec59"
+        }
+      ]
+    },
+    {
+      "archive": "hardware/manufacturing/decoration/B/AeroLights_饰板_R90A1_B_Gerber.zip",
+      "archive_sha256": "9f0c9706c9a79ab21c2b935c030b8a63814d27bc6850de8f537cc8f1700ae106",
+      "files": 11,
+      "members": [
+        {
+          "file": "Gerber_TopLayer.GTL",
+          "bytes": 830840,
+          "sha256": "f6b959d30f705ea8e398d5fafbc30a3d6cdf6b13e5ca9b656e8df6ab7a8a8f61"
+        },
+        {
+          "file": "Gerber_BottomLayer.GBL",
+          "bytes": 833070,
+          "sha256": "647cb769c62377bda5226cdb822004758ed6d26fae410442435d2b7e4e3d7505"
+        },
+        {
+          "file": "Gerber_TopSilkscreenLayer.GTO",
+          "bytes": 628,
+          "sha256": "7a329fdf708885356a2edcc128ed0dec7ba94322fc52c57465280e9a157902e9"
+        },
+        {
+          "file": "Gerber_BottomSilkscreenLayer.GBO",
+          "bytes": 631,
+          "sha256": "628685d4deeda322c95f9cfd65f40d68e19b3ca5baf8e2096c0902f0ffc892ea"
+        },
+        {
+          "file": "Gerber_TopSolderMaskLayer.GTS",
+          "bytes": 819997,
+          "sha256": "3af2b0ffa0b6653697a4acb143496af0e7d3ad596a6372a127d7de1455ab0643"
+        },
+        {
+          "file": "Gerber_BottomSolderMaskLayer.GBS",
+          "bytes": 822541,
+          "sha256": "da59dce81dc06798c44693f0f4c327759b17a2a12460c4d26c95a481bdfd2a45"
+        },
+        {
+          "file": "Gerber_BoardOutlineLayer.GKO",
+          "bytes": 869,
+          "sha256": "f219d88ce117bbfaff59fa344f6893fb26daefe11d18fd9af29c593c0aa25640"
+        },
+        {
+          "file": "Gerber_DrillDrawingLayer.GDD",
+          "bytes": 58486,
+          "sha256": "bc0bd90c0b33fb418901158503f6e8f9a1310d980d08cbd932d0439c74b91f65"
+        },
+        {
+          "file": "Drill_NPTH_Through.DRL",
+          "bytes": 841,
+          "sha256": "1a857379b4173374a6d15c129ef289cd2c6b4113d045ec3c5e1065d063788280"
+        },
+        {
+          "file": "FlyingProbeTesting.json",
+          "bytes": 369,
+          "sha256": "524ca48b264a8aa3e92efa3c72e510a4dbcc434933471adb4f5342fe3de7f253"
+        },
+        {
+          "file": "PCB下单必读.txt",
+          "bytes": 94,
+          "sha256": "dcb3ee1c645c17a009d70726ad9ab708b68a074556fabcf75a4a059d3b43ec59"
+        }
+      ]
+    }
+  ],
   "files": [
     {
       "path": ".gitattributes",
@@ -20,29 +229,14 @@
       "sha256": "4c28c3f4dae2b23de887768eba3e66b19be13d69a789a20e458a0fd163f325c6"
     },
     {
-      "path": "LICENSE",
-      "bytes": 12784,
-      "sha256": "b2b469ff627ed0cbb3de98900c47d2c71f52d1f5239c6b7ea9a510a247b400ba"
-    },
-    {
-      "path": "README.md",
-      "bytes": 3943,
-      "sha256": "78593f1aeff8717677af64dd643b6b13b1c0c8cba678d28ecc739e59bdf1e189"
-    },
-    {
-      "path": "RELEASE_GATE.md",
-      "bytes": 2732,
-      "sha256": "1ade018eff75d6114bee28a4868f3ed69d2c74b3d3ab31a1519194f5b542577c"
-    },
-    {
-      "path": "THIRD_PARTY_NOTICES.md",
-      "bytes": 7073,
-      "sha256": "1f65bc6d6aac15d2dd70b6926a53260b2d3734ec58d0ae4c4691e8d9eee5cc45"
-    },
-    {
       "path": "hardware/core/AeroLights.kicad_dru",
       "bytes": 824,
       "sha256": "776975b4ef5250272bf3752674979dbdd944751384f68ad2ae5381334a9faa44"
+    },
+    {
+      "path": "hardware/core/AeroLights.kicad_pcb",
+      "bytes": 2640039,
+      "sha256": "d9da91620c486eb2d986621830e7b428e7670638bd5a0b674bc0e58bf5f75343"
     },
     {
       "path": "hardware/core/AeroLights.kicad_pro",
@@ -53,6 +247,281 @@
       "path": "hardware/core/AeroLights.kicad_sch",
       "bytes": 335745,
       "sha256": "e37fcd2b032be5376e44081f5995a13b1d2c335894d8528a414a68621255da06"
+    },
+    {
+      "path": "hardware/core/AL.3dshapes/NEXPERIA_SOT403_1_nominal_engineering_NOT_OEM.step",
+      "bytes": 799352,
+      "sha256": "64c3f02f5783b35250eeab267adbbfeb57a0667b5906eaf02dd530dc7c2b16e2"
+    },
+    {
+      "path": "hardware/core/AL.3dshapes/SX1B32.000F0810F30_NOMINAL_P3_2p0x1p6x0p45.step",
+      "bytes": 143728,
+      "sha256": "5b89a20474aa5dd4d8637e4867c102358d011df69a40122940adbc8521847e3b"
+    },
+    {
+      "path": "hardware/core/AL.3dshapes/XBLW_74HC595D_INVERTED_F_review.step",
+      "bytes": 1502481,
+      "sha256": "4a675a06ac57c7eda35a44d2cf65c48c0949443dcbb6a8e39409db05857f5d2c"
+    },
+    {
+      "path": "hardware/core/AL.3dshapes/XL-1005UWC_ENG_P8_NOMINAL_K1_MINUS_X_COLORED.step",
+      "bytes": 86885,
+      "sha256": "a9eec62fb4a5829255664cf56fc4acbc8d6addbc3c4276f9100c15aeaa86dcba"
+    },
+    {
+      "path": "hardware/core/AL.kicad_sym",
+      "bytes": 97478,
+      "sha256": "a93df17b14af8ec4f88610a98c3497ad13e43b4a81ca8838cb88d3bfc7c12203"
+    },
+    {
+      "path": "hardware/core/AL.pretty/AL_NFC_0402.kicad_mod",
+      "bytes": 3154,
+      "sha256": "592604e84bccec5d41f26e89917907a4fa5ffecba0587278a11666fef61fab2d"
+    },
+    {
+      "path": "hardware/core/AL.pretty/AL_NFC_DNP0402.kicad_mod",
+      "bytes": 793,
+      "sha256": "ebde27ed9a98e8e57a4fd2d49032be59d012ac53e7c10709cb65c2714dfff7be"
+    },
+    {
+      "path": "hardware/core/AL.pretty/AL_NFC_SPIRAL_R89_130X.kicad_mod",
+      "bytes": 2959,
+      "sha256": "642f05998f757dbd289dfacc0a1d9aa895e42a11685f61e784e42885eaa5bb53"
+    },
+    {
+      "path": "hardware/core/AL.pretty/AL_QFN28_P04.kicad_mod",
+      "bytes": 21868,
+      "sha256": "52707c367425cae8dea6229125439b40c37614832dc8b0426706909a0f79da12"
+    },
+    {
+      "path": "hardware/core/AL.pretty/AL_RF0201.kicad_mod",
+      "bytes": 2411,
+      "sha256": "c5ba66c0ae89b67fe3aaea9995fff93a606c5b4edf714a5252c6657219969d6e"
+    },
+    {
+      "path": "hardware/core/AL.pretty/AL_RF0402.kicad_mod",
+      "bytes": 2501,
+      "sha256": "9dfad893c8ee527d457fac324684ea66074f3fb63d50cb8a33319db652d4dac2"
+    },
+    {
+      "path": "hardware/core/AL.pretty/AL_TP_1.4.kicad_mod",
+      "bytes": 553,
+      "sha256": "7f7cd65d64a054d6852569096c299922ae981c7e9a2a663f4df225893f27c399"
+    },
+    {
+      "path": "hardware/core/AL.pretty/Alps_SKTGLBE010_mid.kicad_mod",
+      "bytes": 2373,
+      "sha256": "71205d97b17c8d28c6946446bc91e2ee920fb55edd331c3a25de96e38ebd8837"
+    },
+    {
+      "path": "hardware/core/AL.pretty/Everlight_19_219GHC_K2.kicad_mod",
+      "bytes": 936,
+      "sha256": "51d527688f24cbfd160517b8ab98209c080c2554b5001430dc1a7bb2455ac00e"
+    },
+    {
+      "path": "hardware/core/AL.pretty/Nexperia_SOT403_1_74HC595PW_P3.kicad_mod",
+      "bytes": 13510,
+      "sha256": "abae209baf8dc2c89e4d6613d49b7ce01703222912e6e3016ae37ef6c210c5d0"
+    },
+    {
+      "path": "hardware/core/AL.pretty/NXP_HUQFN32_SOT1426_1.kicad_mod",
+      "bytes": 3592,
+      "sha256": "789b759ba7e0292c8a79e8a58c867ea7ee9ac28521b8fb3aff3642172dbb0d26"
+    },
+    {
+      "path": "hardware/core/AL.pretty/NXP_NT3H2111_SOT902_3.kicad_mod",
+      "bytes": 1779,
+      "sha256": "3007db0ce7a30620632926585b126d310181470ef90146f2eff570acc473b2dd"
+    },
+    {
+      "path": "hardware/core/AL.pretty/R89_BQ24040_DSQ0010A.kicad_mod",
+      "bytes": 1974,
+      "sha256": "bcfa482ff64dafc0b09a62ad491b78d62f92f4425677e35bff9530aeb618ac0e"
+    },
+    {
+      "path": "hardware/core/AL.pretty/R89_CELL_WIRE_2P.kicad_mod",
+      "bytes": 879,
+      "sha256": "be172a4e90cd04a32d811aec4bc311649c6359f13b81b0e9c47963afe46cae33"
+    },
+    {
+      "path": "hardware/core/AL.pretty/R89_CF227_06S_1P6.kicad_mod",
+      "bytes": 1793,
+      "sha256": "0df1daac8aeaf1b7a9e0f33883f4a83fb65ae019209682dfcc9d64dbf6746a09"
+    },
+    {
+      "path": "hardware/core/AL.pretty/R89_DMP2035U_SOT23.kicad_mod",
+      "bytes": 975,
+      "sha256": "9fb2b8d3046a8756f66cec6223b13d0abb75cbb282c8199c948678141eb9e5c8"
+    },
+    {
+      "path": "hardware/core/AL.pretty/R89_NEX_SOT762_1.kicad_mod",
+      "bytes": 2543,
+      "sha256": "a16dfb6fb77ee8d227bec42ad80cd27a0c55634de266fac4de1f69e967004a9f"
+    },
+    {
+      "path": "hardware/core/AL.pretty/R89_NTC0402.kicad_mod",
+      "bytes": 2063,
+      "sha256": "13b697f973ba261479d7250f0b84c501c35dbd08f9247e6126c94458be31b512"
+    },
+    {
+      "path": "hardware/core/AL.pretty/R89_R2010_SHUNT.kicad_mod",
+      "bytes": 863,
+      "sha256": "2483fe7f093f8909ea4017947deccdd14439f6ef8b1001454695ea72ba8c8100"
+    },
+    {
+      "path": "hardware/core/AL.pretty/R89_SGM2040_UTDFN4.kicad_mod",
+      "bytes": 1700,
+      "sha256": "575938a20823da4fc85a26b126a5daeed0028b8f25ece6e0be7b1f5dd00ace4c"
+    },
+    {
+      "path": "hardware/core/AL.pretty/R89_SGM803B_SOT23_3.kicad_mod",
+      "bytes": 1010,
+      "sha256": "ed004357214ee02c249fa6c896648d0aaf03a1ad2c8ce50cd1cfc92ecf9ccea6"
+    },
+    {
+      "path": "hardware/core/AL.pretty/R89_SL197_DFN2X2_6_SPLIT_EP.kicad_mod",
+      "bytes": 1721,
+      "sha256": "371961f80d44958b24696c6a75da09b75345247445ae96bc2071080dc8b19816"
+    },
+    {
+      "path": "hardware/core/AL.pretty/R89_TI_DQA0010_ESD.kicad_mod",
+      "bytes": 1948,
+      "sha256": "ca8cdf62db511043e82daa90d4f328627a8fe8da3518ad656f672059090fb209"
+    },
+    {
+      "path": "hardware/core/AL.pretty/R89_TPS3700_DSE6.kicad_mod",
+      "bytes": 1319,
+      "sha256": "ddfd640c7d240e9323faf38aa9a65086adabd72c1bc10bc1305f3f1dc21641c7"
+    },
+    {
+      "path": "hardware/core/AL.pretty/R89_Zero_R0603_Yageo.kicad_mod",
+      "bytes": 3089,
+      "sha256": "6a82c0ae32ab8a9f9ede6c8c898a9f30339c8af562ec00d2155a8cfd0f6ed4f6"
+    },
+    {
+      "path": "hardware/core/AL.pretty/R90_Richtek_TSOT23_5_DS9080_p19.kicad_mod",
+      "bytes": 1618,
+      "sha256": "61576c0c442a1f2900abe1549b974223b3ba52c34cc80a0f0b8f6e5ddcd40483"
+    },
+    {
+      "path": "hardware/core/AL.pretty/R90_TENGJUN_168626_16P_SINK2P1.kicad_mod",
+      "bytes": 2941,
+      "sha256": "7cca49a6a6c3aa7ddd520f1172bba8531101f597c71219c4eaf02ac75681d439"
+    },
+    {
+      "path": "hardware/core/AL.pretty/R90_TP4056_EMSOP8_EP.kicad_mod",
+      "bytes": 1788,
+      "sha256": "91dcb3529b54b295c664147e6bedfc9cccc415775522cab232746a6c11eed3c7"
+    },
+    {
+      "path": "hardware/core/AL.pretty/R92_HRO_31_M_13B_16P_B_NORMAL.kicad_mod",
+      "bytes": 2919,
+      "sha256": "fc2a93bd892770eebaf2563d41ede6956dd3b49f59eeda7b32009c9f9839abd5"
+    },
+    {
+      "path": "hardware/core/AL.pretty/ROHM_VMT3_RUM.kicad_mod",
+      "bytes": 1216,
+      "sha256": "cb790ebc98b85496b32730419a63c3d65b1491169fa3364a393f5e5668b76a1c"
+    },
+    {
+      "path": "hardware/core/AL.pretty/SCTF_S1B_2016_4P.kicad_mod",
+      "bytes": 1138,
+      "sha256": "29d7e51f7cd41fea4909e85f81aa3eeb5bf3016661888144bdad4d506cc45378"
+    },
+    {
+      "path": "hardware/core/AL.pretty/SEM_0201_03.kicad_mod",
+      "bytes": 2848,
+      "sha256": "a94c932b5cd8fedf3cfd8be2ddaab4dbbd6ddb1ca6b074486422c1e715db032f"
+    },
+    {
+      "path": "hardware/core/AL.pretty/SEM_0201_03_R81_local_mask_C15.kicad_mod",
+      "bytes": 13694,
+      "sha256": "004fcd69a8b3667157f5f1d8c7bb77098cf4652b33630fcfb771fa5408606ca9"
+    },
+    {
+      "path": "hardware/core/AL.pretty/SEM_0402_05.kicad_mod",
+      "bytes": 812,
+      "sha256": "a598767e19e017bb0fec11fefcacfe84dc04138c970b5f104471f48dc844d5a3"
+    },
+    {
+      "path": "hardware/core/AL.pretty/SEM_0402_15.kicad_mod",
+      "bytes": 808,
+      "sha256": "0e61121d20c1c9ac9f281f65df7f5dc2751c4ea778c515743dc19079c0197485"
+    },
+    {
+      "path": "hardware/core/AL.pretty/SEM_0402_20.kicad_mod",
+      "bytes": 806,
+      "sha256": "9a29196d56a6aa20e18352a8a6a4bf4083f94d3d45f24f39df915ce90706de3d"
+    },
+    {
+      "path": "hardware/core/AL.pretty/TI_AN043_IFA_USB_OriginalGerber.kicad_mod",
+      "bytes": 5262,
+      "sha256": "75940b9f903347500379c2f1a001804d07fd4e76d47d2d1b52e7ac7ec2ae2a2e"
+    },
+    {
+      "path": "hardware/core/AL.pretty/TI_DCK0006A_TPS22919.kicad_mod",
+      "bytes": 1598,
+      "sha256": "c74e63fc9bcb4128e3512a45cb10d9e0aec7c1d927ec5231eb071d3b03ec98fc"
+    },
+    {
+      "path": "hardware/core/AL.pretty/TI_DSK0010A.kicad_mod",
+      "bytes": 2639,
+      "sha256": "646fb8c2252d7faec33fa2d98cd49b75087a79bb81598be54184a79d83845997"
+    },
+    {
+      "path": "hardware/core/AL.pretty/TI_RUT0012A.kicad_mod",
+      "bytes": 2530,
+      "sha256": "2f93a7ee763e09d75607ca8f0b693e82bbc51e91c02bedb9d5a929d0ce6d54d9"
+    },
+    {
+      "path": "hardware/core/AL.pretty/TI_YFP0004_W023.kicad_mod",
+      "bytes": 1609,
+      "sha256": "58f0c55cbaea6dbb8183a252108afcda9b1845e82f691fa407c5a864d4f4a0dc"
+    },
+    {
+      "path": "hardware/core/AL.pretty/TY_BR_LSQPB160807.kicad_mod",
+      "bytes": 3274,
+      "sha256": "c23ae70f0778559421c5e9186c0b496fb4387970c6f163126238c4272cefdab8"
+    },
+    {
+      "path": "hardware/core/AL.pretty/UniOhm_R0201_WM.kicad_mod",
+      "bytes": 1777,
+      "sha256": "a739a03ffece40e8cf84e120fd7ffb404c21f8dd1f947dfd26143122df87f386"
+    },
+    {
+      "path": "hardware/core/AL.pretty/UniOhm_R0201_WM_R81X2_R32_local_mask_paste.kicad_mod",
+      "bytes": 19458,
+      "sha256": "3a8f68d03f726f9bbb8affe0f3ec33beeb9f06e15d7d6dd691172b031e716554"
+    },
+    {
+      "path": "hardware/core/AL.pretty/UniOhm_R0201_WM_STENCIL_INBOARD.kicad_mod",
+      "bytes": 2608,
+      "sha256": "a1792d4725c9ff342377e40978f1d715ad7c167948b7bb2e8ff2600b0f1a3966"
+    },
+    {
+      "path": "hardware/core/AL.pretty/UniOhm_R0402_WG_D5_ACTUAL.kicad_mod",
+      "bytes": 2887,
+      "sha256": "32e3db83a461e7b015efe19350c56b69d9527b63d90fcbab1a25386152ff0c22"
+    },
+    {
+      "path": "hardware/core/AL.pretty/XBLW_SOP16_reverse_recess_review.kicad_mod",
+      "bytes": 2222,
+      "sha256": "11c7167b67c38665f8a043dbe6208ee2376fd7b8c0a3778b2c17daa9af2a8e46"
+    },
+    {
+      "path": "hardware/core/AL.pretty/XL1005SURC_0402_K1.kicad_mod",
+      "bytes": 1002,
+      "sha256": "bd22168e06999b84e682e104d833b897d56f05cb683d2259a45bf73b92b23528"
+    },
+    {
+      "path": "hardware/core/AL.pretty/XL1005UWC_0402_K1.kicad_mod",
+      "bytes": 1149,
+      "sha256": "81e71c4c6ab38223af71cc75363f8cedfc74b8f8238095cea4c1c0dce90ecd58"
+    },
+    {
+      "path": "hardware/core/AL.pretty/XL1005UWC_0402_K1_R81_local_mask_D15.kicad_mod",
+      "bytes": 9543,
+      "sha256": "5dcbbe9d70de5c47b1bb2f0cb78d4f08492691cc494e4b6819dfcc44b434ea29"
     },
     {
       "path": "hardware/core/D5_LED_16_added.kicad_sch",
@@ -70,9 +539,79 @@
       "sha256": "8480763ccacbdde4942d0ddc14123ee6302696ef4c7f21950f7fcf912a43fe35"
     },
     {
+      "path": "hardware/core/fp-lib-table",
+      "bytes": 142,
+      "sha256": "7fc2363d09808f2e2a4f6f01b9aaed8ac00a7e0717f1c7f3c1cb6731d4d96fe5"
+    },
+    {
       "path": "hardware/core/NFC.kicad_sch",
       "bytes": 15633,
       "sha256": "748771717b0fc1200c2af2cf6255a044bf7bc2c199fb5c145527c531e62adfcd"
+    },
+    {
+      "path": "hardware/core/sym-lib-table",
+      "bytes": 139,
+      "sha256": "760044282033125ec670323b1ed5897c022ea6b842b67331968e064af032b08a"
+    },
+    {
+      "path": "hardware/decoration/A_B_Native_Projects/AeroLights_饰板_R90A1_A.epro2",
+      "bytes": 1042910,
+      "sha256": "9814c4e0be13cd1d27d61280caac3c9be70addb85721b7ece30f9646af76369c"
+    },
+    {
+      "path": "hardware/decoration/A_B_Native_Projects/AeroLights_饰板_R90A1_B.epro2",
+      "bytes": 1042917,
+      "sha256": "d391e114cde7977f004065431e7caec95e2aba71e98af070e61ae88fa0ce99ed"
+    },
+    {
+      "path": "hardware/decoration/Native_Expanded/A/AeroLights_饰板_R90A1_A.eprj3",
+      "bytes": 2126,
+      "sha256": "3b1316073ca3c7d12d37e2ad73d43cc04a72722b4cfc94e3014f46da69ac684d"
+    },
+    {
+      "path": "hardware/decoration/Native_Expanded/A/panel/Panel1.epan2",
+      "bytes": 293,
+      "sha256": "93f8dd07f3fd5cb6f7eca99bffbe260ed6e073b6d0b04751f9d53dfb79b836a9"
+    },
+    {
+      "path": "hardware/decoration/Native_Expanded/A/pcb/饰板PCB_R90A1_A.epcb2",
+      "bytes": 2880628,
+      "sha256": "d02aa69393476e6003e5f2816c1e53103ccf7c00cb5fb7b383cce260cf9bec0c"
+    },
+    {
+      "path": "hardware/decoration/Native_Expanded/A/sch/Schematic1/P1.esch2",
+      "bytes": 77235,
+      "sha256": "07c3cc4cb19d428194c699cdc667edd74b8a74485a7720d129cc77745a3a684d"
+    },
+    {
+      "path": "hardware/decoration/Native_Expanded/A/sch/Schematic1/Schematic1.ecfg",
+      "bytes": 332,
+      "sha256": "5530bdcd65401f588c03c7f1bbc135cb19d01690c8558734ee6c0b7d2c00ac58"
+    },
+    {
+      "path": "hardware/decoration/Native_Expanded/B/AeroLights_饰板_R90A1_B.eprj3",
+      "bytes": 2126,
+      "sha256": "c8f5f16580eab78d066db60609900cef43bd109d8e45f67bbec226f5a2b91319"
+    },
+    {
+      "path": "hardware/decoration/Native_Expanded/B/panel/Panel1.epan2",
+      "bytes": 293,
+      "sha256": "744cf03c154e0139e4a6143aa0d4b0620ff17292a6a3df73a7189ace9ebcd7ea"
+    },
+    {
+      "path": "hardware/decoration/Native_Expanded/B/pcb/饰板PCB_R90A1_B.epcb2",
+      "bytes": 2880628,
+      "sha256": "0605ca08382e2d2fb602183af76e47a723ce6e791eca1b033695630567cff1ce"
+    },
+    {
+      "path": "hardware/decoration/Native_Expanded/B/sch/Schematic1/P1.esch2",
+      "bytes": 77235,
+      "sha256": "4f41a9d5cd1c24802a4aed86e89cf0a13cf7a38fc8227c6ef555a5a357ab837e"
+    },
+    {
+      "path": "hardware/decoration/Native_Expanded/B/sch/Schematic1/Schematic1.ecfg",
+      "bytes": 332,
+      "sha256": "272edb45e3cf3dea41015db846bd7a56a258ac2d8c11a4f8ee58bb396a487d22"
     },
     {
       "path": "hardware/manufacturing/core/BOM.csv",
@@ -80,9 +619,84 @@
       "sha256": "5d8ff674871506011f5241fd0b33be786e2f1be1e1c0bd6fb501eed22613d0b8"
     },
     {
+      "path": "hardware/manufacturing/core/CAM/AeroLights-B_Cu.gbl",
+      "bytes": 372682,
+      "sha256": "3ebb456840bce403112e3dd68445bd5d576af4f74062efc2540851fb8f0b7135"
+    },
+    {
+      "path": "hardware/manufacturing/core/CAM/AeroLights-B_Mask.gbs",
+      "bytes": 20250,
+      "sha256": "80e9748a5d17c5a6eec9c189edceca94fcfcf2140b2f99f61bf0138ce29f6ff2"
+    },
+    {
+      "path": "hardware/manufacturing/core/CAM/AeroLights-b_paste.gbp",
+      "bytes": 9449,
+      "sha256": "e0a6ecff4370036e87a9b261678961ea336f6dbe1599e408c3f5dbb1d1028a17"
+    },
+    {
+      "path": "hardware/manufacturing/core/CAM/AeroLights-b_silkscreen.gbo",
+      "bytes": 471,
+      "sha256": "709fb9809bec8bb3ad9877df5b7e3dfe8cf6f13304571d585f7a0b3e43cda843"
+    },
+    {
+      "path": "hardware/manufacturing/core/CAM/AeroLights-Edge_Cuts.gm1",
+      "bytes": 5227,
+      "sha256": "d1e53a4d7184e93389322ce089fc37fe59592b8705422e03d563b0d7b6c63f76"
+    },
+    {
+      "path": "hardware/manufacturing/core/CAM/AeroLights-F_Cu.gtl",
+      "bytes": 553109,
+      "sha256": "3726b4c2b2a3590fc4a09546abfe799224d34cb840aa1cb1a74b32ea31904369"
+    },
+    {
+      "path": "hardware/manufacturing/core/CAM/AeroLights-F_Mask.gts",
+      "bytes": 42391,
+      "sha256": "06f1f80c91c4fc6adec46875f26c6a68c06c38aeb7c093faace5b41ebfa46fd5"
+    },
+    {
+      "path": "hardware/manufacturing/core/CAM/AeroLights-f_paste.gtp",
+      "bytes": 28590,
+      "sha256": "ab9f2c0a609b585b4378c35ef1e2bd9a51ae276a0099d952006dcaa03abe34cc"
+    },
+    {
+      "path": "hardware/manufacturing/core/CAM/AeroLights-f_silkscreen.gto",
+      "bytes": 1076,
+      "sha256": "5ddae6f8697c6e50aff34863097fdab97edf7f88909ae7c821fb401c12a5c4f9"
+    },
+    {
+      "path": "hardware/manufacturing/core/CAM/AeroLights-In1_Cu.g1",
+      "bytes": 394401,
+      "sha256": "2460f33a5d512bf58f55f53cf1bb3928404dfb54fc7ff3e9c5680937edbe1ee5"
+    },
+    {
+      "path": "hardware/manufacturing/core/CAM/AeroLights-In2_Cu.g2",
+      "bytes": 15702,
+      "sha256": "4dfbb0fc9ea1f5e7dc1589261dfd8ca1743517826efc518543b2832e19d5e37b"
+    },
+    {
+      "path": "hardware/manufacturing/core/CAM/AeroLights-job.gbrjob",
+      "bytes": 3895,
+      "sha256": "98c3ea5203e2b392390f43b8ed7fe05edd52f95db90f074f1d43170ca3ce87be"
+    },
+    {
+      "path": "hardware/manufacturing/core/CAM/AeroLights-NPTH.drl",
+      "bytes": 276,
+      "sha256": "91271cb6bc22c3cb007013db94b4773e667226c36c72f157b8e57e46e7095726"
+    },
+    {
+      "path": "hardware/manufacturing/core/CAM/AeroLights-PTH.drl",
+      "bytes": 6899,
+      "sha256": "0f6430e44cbdd47ca81ae10837fbc8ae2ab08f1308cd6642364132290e2434a2"
+    },
+    {
       "path": "hardware/manufacturing/core/CPL.csv",
       "bytes": 28249,
       "sha256": "c2295d92c671b5bff5f10e7b3511f6f0e9cb96b679d7aa52fcaf5f6137e32d3d"
+    },
+    {
+      "path": "hardware/manufacturing/core/Gerber.zip",
+      "bytes": 405012,
+      "sha256": "1b6ee84e395daad4e993e070bc73ba049f3565eaf3a49d1f0bc6c7fd7073d63f"
     },
     {
       "path": "hardware/manufacturing/core/R93AF_BOM_COMPLETE_CONDITIONAL.csv",
@@ -125,6 +739,126 @@
       "sha256": "cdaf495857620442b46d38864b6903aacfae16639bcdb2daa0889012bcea3259"
     },
     {
+      "path": "hardware/manufacturing/decoration/A/AeroLights_饰板_R90A1_A_Gerber.zip",
+      "bytes": 943865,
+      "sha256": "919ac85e9ce19d907de8d8d468278bd9ab8f65170fc2d310e3f4595d204005a9"
+    },
+    {
+      "path": "hardware/manufacturing/decoration/A/CAM/Drill_NPTH_Through.DRL",
+      "bytes": 841,
+      "sha256": "c7ded51367c29c1e791cbd486c42e4c5352d52a2dd284da7d87a31f949b20e1b"
+    },
+    {
+      "path": "hardware/manufacturing/decoration/A/CAM/FlyingProbeTesting.json",
+      "bytes": 369,
+      "sha256": "524ca48b264a8aa3e92efa3c72e510a4dbcc434933471adb4f5342fe3de7f253"
+    },
+    {
+      "path": "hardware/manufacturing/decoration/A/CAM/Gerber_BoardOutlineLayer.GKO",
+      "bytes": 869,
+      "sha256": "e4320ade65b2f2a9f11239a63812bb919d647abbabd61724088434d4dd64ede8"
+    },
+    {
+      "path": "hardware/manufacturing/decoration/A/CAM/Gerber_BottomLayer.GBL",
+      "bytes": 833070,
+      "sha256": "0a5c0922f0014abd317e10f0fa8489e35c5626490a64b5787bd2434f72c37b8e"
+    },
+    {
+      "path": "hardware/manufacturing/decoration/A/CAM/Gerber_BottomSilkscreenLayer.GBO",
+      "bytes": 631,
+      "sha256": "91b1fc405b994a92467aef0d0537f0f0a1832dd09710c18d0c9ede6c0f5f3d4c"
+    },
+    {
+      "path": "hardware/manufacturing/decoration/A/CAM/Gerber_BottomSolderMaskLayer.GBS",
+      "bytes": 822541,
+      "sha256": "e7316da702b6bc6d236bbf446f6d42e0ac4a3badecfa1abd1530d8c41b46ca31"
+    },
+    {
+      "path": "hardware/manufacturing/decoration/A/CAM/Gerber_DrillDrawingLayer.GDD",
+      "bytes": 58486,
+      "sha256": "fb58ec8d9e4ed81c099289430b8b947ec92f0649b04e9922048a5fa3dbf3ea60"
+    },
+    {
+      "path": "hardware/manufacturing/decoration/A/CAM/Gerber_TopLayer.GTL",
+      "bytes": 830840,
+      "sha256": "6dcb6f7d8e50159793263df0f9d8cd5844b594dc2facf4eec09fa56cbcf1095d"
+    },
+    {
+      "path": "hardware/manufacturing/decoration/A/CAM/Gerber_TopSilkscreenLayer.GTO",
+      "bytes": 628,
+      "sha256": "83b33f0b6d4e9a1f298fd5b3388b93845ec829061b10c93870adc49372898e44"
+    },
+    {
+      "path": "hardware/manufacturing/decoration/A/CAM/Gerber_TopSolderMaskLayer.GTS",
+      "bytes": 819997,
+      "sha256": "965ff1bced475a4f353ca8672a832194aa48cfe354d396c36e2c7a8cb8a22997"
+    },
+    {
+      "path": "hardware/manufacturing/decoration/A/CAM/PCB下单必读.txt",
+      "bytes": 94,
+      "sha256": "dcb3ee1c645c17a009d70726ad9ab708b68a074556fabcf75a4a059d3b43ec59"
+    },
+    {
+      "path": "hardware/manufacturing/decoration/B/AeroLights_饰板_R90A1_B_Gerber.zip",
+      "bytes": 943851,
+      "sha256": "9f0c9706c9a79ab21c2b935c030b8a63814d27bc6850de8f537cc8f1700ae106"
+    },
+    {
+      "path": "hardware/manufacturing/decoration/B/CAM/Drill_NPTH_Through.DRL",
+      "bytes": 841,
+      "sha256": "1a857379b4173374a6d15c129ef289cd2c6b4113d045ec3c5e1065d063788280"
+    },
+    {
+      "path": "hardware/manufacturing/decoration/B/CAM/FlyingProbeTesting.json",
+      "bytes": 369,
+      "sha256": "524ca48b264a8aa3e92efa3c72e510a4dbcc434933471adb4f5342fe3de7f253"
+    },
+    {
+      "path": "hardware/manufacturing/decoration/B/CAM/Gerber_BoardOutlineLayer.GKO",
+      "bytes": 869,
+      "sha256": "f219d88ce117bbfaff59fa344f6893fb26daefe11d18fd9af29c593c0aa25640"
+    },
+    {
+      "path": "hardware/manufacturing/decoration/B/CAM/Gerber_BottomLayer.GBL",
+      "bytes": 833070,
+      "sha256": "647cb769c62377bda5226cdb822004758ed6d26fae410442435d2b7e4e3d7505"
+    },
+    {
+      "path": "hardware/manufacturing/decoration/B/CAM/Gerber_BottomSilkscreenLayer.GBO",
+      "bytes": 631,
+      "sha256": "628685d4deeda322c95f9cfd65f40d68e19b3ca5baf8e2096c0902f0ffc892ea"
+    },
+    {
+      "path": "hardware/manufacturing/decoration/B/CAM/Gerber_BottomSolderMaskLayer.GBS",
+      "bytes": 822541,
+      "sha256": "da59dce81dc06798c44693f0f4c327759b17a2a12460c4d26c95a481bdfd2a45"
+    },
+    {
+      "path": "hardware/manufacturing/decoration/B/CAM/Gerber_DrillDrawingLayer.GDD",
+      "bytes": 58486,
+      "sha256": "bc0bd90c0b33fb418901158503f6e8f9a1310d980d08cbd932d0439c74b91f65"
+    },
+    {
+      "path": "hardware/manufacturing/decoration/B/CAM/Gerber_TopLayer.GTL",
+      "bytes": 830840,
+      "sha256": "f6b959d30f705ea8e398d5fafbc30a3d6cdf6b13e5ca9b656e8df6ab7a8a8f61"
+    },
+    {
+      "path": "hardware/manufacturing/decoration/B/CAM/Gerber_TopSilkscreenLayer.GTO",
+      "bytes": 628,
+      "sha256": "7a329fdf708885356a2edcc128ed0dec7ba94322fc52c57465280e9a157902e9"
+    },
+    {
+      "path": "hardware/manufacturing/decoration/B/CAM/Gerber_TopSolderMaskLayer.GTS",
+      "bytes": 819997,
+      "sha256": "3af2b0ffa0b6653697a4acb143496af0e7d3ad596a6372a127d7de1455ab0643"
+    },
+    {
+      "path": "hardware/manufacturing/decoration/B/CAM/PCB下单必读.txt",
+      "bytes": 94,
+      "sha256": "dcb3ee1c645c17a009d70726ad9ab708b68a074556fabcf75a4a059d3b43ec59"
+    },
+    {
       "path": "hardware/mechanical/exports/Frame.step",
       "bytes": 27744218,
       "sha256": "8816317e3bba9a383dca43ab5c36ca0c213542a07b284511cb9965b050b85166"
@@ -145,11 +879,6 @@
       "sha256": "96fddd95e2b9776dad41caf1d0a898dcd8b8cd33858fdd1a3179f638d8e9c0bc"
     },
     {
-      "path": "hardware/mechanical/frame_source/README.md",
-      "bytes": 1074,
-      "sha256": "1106cc7eb0c8e1faeb4ad334f26511489d6c5a65ee7d9daf0d5de18738ea1ab9"
-    },
-    {
       "path": "hardware/mechanical/frame_source/kernel.py",
       "bytes": 4354,
       "sha256": "1898ff1c3ac3643883b0697127631942c19f82d34091d67ce77588e6c9a1d93a"
@@ -160,6 +889,11 @@
       "sha256": "75b8ad472241f38117593ffd418ff2158513a52daf20f933743e8db5f62f2ab8"
     },
     {
+      "path": "hardware/mechanical/frame_source/README.md",
+      "bytes": 1074,
+      "sha256": "1106cc7eb0c8e1faeb4ad334f26511489d6c5a65ee7d9daf0d5de18738ea1ab9"
+    },
+    {
       "path": "hardware/mechanical/frame_source/rebuild_frame.py",
       "bytes": 4619,
       "sha256": "42e12ef6f7a937527c298e129395632b3e46917d781e86d92420da98f2638f97"
@@ -168,6 +902,31 @@
       "path": "hardware/mechanical/frame_source/requirements.txt",
       "bytes": 133,
       "sha256": "71ce95a4576ce6f2a51ca60f7ca8ac6b61dba48d81b80b3b7217ee0094bb48b4"
+    },
+    {
+      "path": "hardware/mechanical/frame_source/source/core_true_actual_relief.wkt",
+      "bytes": 151974,
+      "sha256": "203aede662db4e635e8790895490e49d42364f225770dc28bae08fd4df1f137d"
+    },
+    {
+      "path": "hardware/mechanical/frame_source/source/extra_0_root.wkt",
+      "bytes": 4891,
+      "sha256": "721bfa463f4eb6fb8bcc29f04413210e115bcc80c7a4ff64009c66ee8b47ed8d"
+    },
+    {
+      "path": "hardware/mechanical/frame_source/source/extra_0_tip.wkt",
+      "bytes": 7386,
+      "sha256": "0c608e8b3e39fe478cdcbc17a9b9a0ddc6c8f20b1b98fc309001225fbe0aad3b"
+    },
+    {
+      "path": "hardware/mechanical/frame_source/source/extra_1_root.wkt",
+      "bytes": 4930,
+      "sha256": "eb5401f59f34316ace635215b02d510d0a5e59c575b3850bb4a2bf7d46d83810"
+    },
+    {
+      "path": "hardware/mechanical/frame_source/source/extra_1_tip.wkt",
+      "bytes": 7315,
+      "sha256": "d92f29c4b489d33e2a5d7aba917e7159562e31b054a0541f9a47ee7b457085a8"
     },
     {
       "path": "hardware/mechanical/frame_source/source/R90J_real_frame_base_00_0.wkt",
@@ -295,34 +1054,49 @@
       "sha256": "5658e80feb8c599fb5bac8fffcae6869f4ed64cab8675ebc40092d6c9bd2918e"
     },
     {
-      "path": "hardware/mechanical/frame_source/source/core_true_actual_relief.wkt",
-      "bytes": 151974,
-      "sha256": "203aede662db4e635e8790895490e49d42364f225770dc28bae08fd4df1f137d"
-    },
-    {
-      "path": "hardware/mechanical/frame_source/source/extra_0_root.wkt",
-      "bytes": 4891,
-      "sha256": "721bfa463f4eb6fb8bcc29f04413210e115bcc80c7a4ff64009c66ee8b47ed8d"
-    },
-    {
-      "path": "hardware/mechanical/frame_source/source/extra_0_tip.wkt",
-      "bytes": 7386,
-      "sha256": "0c608e8b3e39fe478cdcbc17a9b9a0ddc6c8f20b1b98fc309001225fbe0aad3b"
-    },
-    {
-      "path": "hardware/mechanical/frame_source/source/extra_1_root.wkt",
-      "bytes": 4930,
-      "sha256": "eb5401f59f34316ace635215b02d510d0a5e59c575b3850bb4a2bf7d46d83810"
-    },
-    {
-      "path": "hardware/mechanical/frame_source/source/extra_1_tip.wkt",
-      "bytes": 7315,
-      "sha256": "d92f29c4b489d33e2a5d7aba917e7159562e31b054a0541f9a47ee7b457085a8"
-    },
-    {
       "path": "hardware/optics/OpticalMap.csv",
       "bytes": 16685,
       "sha256": "786a45f992a6ccb7472c904b2b51024a99bcf54977f24add153e7d0271b50a20"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 12784,
+      "sha256": "b2b469ff627ed0cbb3de98900c47d2c71f52d1f5239c6b7ea9a510a247b400ba"
+    },
+    {
+      "path": "LICENSE.zh-CN.md",
+      "bytes": 10475,
+      "sha256": "48383a29a16c8aa28421f1d70fefd03d7808df0e49050d3d93538e12c1ff041d"
+    },
+    {
+      "path": "README.md",
+      "bytes": 4982,
+      "sha256": "81f08e9f51c14e9100cc066af263a3be6009bde651bfd9a2f6836ec2b4bfaa49"
+    },
+    {
+      "path": "README.zh-CN.md",
+      "bytes": 4284,
+      "sha256": "19f319db7b7cc9fb6ffe2683c5a2b89a157572e9fcbc3169de996b3a57546598"
+    },
+    {
+      "path": "RELEASE_GATE.md",
+      "bytes": 2217,
+      "sha256": "ac7f2f5105f754331aafb8502d4889a925a6694dbedad04aecfd60347eea8fca"
+    },
+    {
+      "path": "RELEASE_GATE.zh-CN.md",
+      "bytes": 1632,
+      "sha256": "e7f135a29fd4eb10bb6e5bdd65debba88af95f0a33c48527b44f0c5442c44850"
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.md",
+      "bytes": 5911,
+      "sha256": "840062312b0a9519399fb35eded98c365bc784253e3c62dab9b4e849681f96d2"
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.zh-CN.md",
+      "bytes": 4548,
+      "sha256": "1d6ebeea547d83ec3faadc0d0cb8b6a9b1c6efcb82b1ab77306fc41cfc65458a"
     },
     {
       "path": "verification/DRC_R93AF.json",

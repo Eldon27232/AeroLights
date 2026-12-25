@@ -1,0 +1,13 @@
+(footprint
+"XL1005SURC_0402_K1"
+(version 20240108)
+(generator "AeroLights")
+(layer "F.Cu")
+(property "Reference" "REF**" (at 0 0 0) (layer "F.Fab") (uuid "be04df19-fa72-4096-a15b-68f35fb7839f") (effects (font (size 0.48 0.48) (thickness 0.075))))
+(property "Value" "XL1005SURC_0402_K1" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "770c763a-e4f0-4668-958d-f9ca6b09e1ed") (effects (font (size 0.48 0.48) (thickness 0.075))))
+(attr smd)
+(pad "1" smd rect (at -0.4 0 360) (size 0.3 0.55) (layers "F.Cu" "F.Mask" "F.Paste") (solder_paste_margin_ratio -0.052786))
+(pad "2" smd rect (at 0.4 0 360) (size 0.3 0.55) (layers "F.Cu" "F.Mask" "F.Paste") (solder_paste_margin_ratio -0.052786))
+(fp_rect (start -0.5 -0.25) (end 0.5 0.25) (stroke (width .06) (type default)) (fill no) (layer "F.Fab") (uuid "c1c1a9b6-0fa6-548f-9f4d-409036b42872"))
+(fp_rect (start -0.6 -0.35) (end 0.6 0.35) (stroke (width .06) (type default)) (fill no) (layer "F.CrtYd") (uuid "4668a660-b3f1-5aae-98e2-791b1048a39d"))
+)

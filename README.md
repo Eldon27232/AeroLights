@@ -1,34 +1,38 @@
 # AeroLights D5
 
-**航空灯光纪念卡 · R93AF · Non-commercial source-available hardware**
+[简体中文](README.zh-CN.md) · [English license](LICENSE) · [许可证中文译文](LICENSE.zh-CN.md)
 
-AeroLights D5 is a compact double-sided aviation-light commemorative card design, with 64 independent LEDs (32 front + 32 rear), CH592F BLE, passive NT3H2111 NFC, USB-C charging, and a sealed assembly design intent. This public source snapshot is based on the actual R93AF engineering revision, nominal **96 × 62 × 4.98 mm**, using a **1.0 mm four-layer core** and two **0.8 mm decorative boards**. A later 3.98 mm promotional render is not a completed alternative hardware revision.
+**Aviation-light commemorative card · R93AF · Non-commercial source-available hardware**
 
-## What's available / 已公开的文件
+AeroLights D5 is a compact double-sided aviation-light commemorative card with 64 independently controllable LEDs (32 front + 32 rear), CH592F BLE, passive NT3H2111 NFC, a rechargeable UFX023540 cell, USB-C charging, and sealed assembly design intent. This repository contains the actual R93AF engineering revision: nominal **96 × 62 × 4.98 mm**, **1.0 mm four-layer core PCB**, and two **0.8 mm** full decorative PCBs. The later 3.98 mm promotional model was not an independently verified electrical/mechanical hardware revision.
+
+## Published engineering files
 
 | Directory | Content |
 |---|---|
-| `hardware/core/` | Native KiCad 10.0.9 schematic pages, project settings and authored design rules |
-| `hardware/manufacturing/core/` | Original R93AF BOM and CPL tables (conditional sample-engineering documents, not order-ready) |
-| `hardware/optics/` | Actual optical map and 64 independent LED control positions |
-| `hardware/mechanical/exports/` | Original one-piece frame STEP/STL and plain decorative-substrate geometry STEP |
-| `hardware/mechanical/frame_source/` | Isolated frame-only digital reconstruction recipe, original frame WKT inputs and pinned dependencies |
-| `verification/` | Original digital ERC/DRC evidence, scoped exceptions, light-map and charge/sleep calculations |
+| [hardware/core/](hardware/core/) | Complete editable R93AF KiCad 10.0.9 project: schematic pages, full PCB layout, rules, project-local symbols, referenced footprints and models |
+| [hardware/manufacturing/core/](hardware/manufacturing/core/) | Original ordinary four-layer [Gerber ZIP](hardware/manufacturing/core/Gerber.zip), [14 individual CAM files](hardware/manufacturing/core/CAM/), BOM/CPL and conditional process tables |
+| [hardware/decoration/](hardware/decoration/) | Exact R90A1 A/B native JLC EDA Professional decorative-board projects and expanded editable native sources |
+| [hardware/manufacturing/decoration/](hardware/manufacturing/decoration/) | Original A and B decorative-board Gerber ZIPs, each with 11 individual CAM files |
+| [hardware/optics/](hardware/optics/) | Exact 64 optical axes and independent LED control mapping |
+| [hardware/mechanical/exports/](hardware/mechanical/exports/) | Original one-piece frame STEP/STL and plain front/back decorative-substrate STEP |
+| [hardware/mechanical/frame_source/](hardware/mechanical/frame_source/) | Isolated frame-only recipe, 30 original frame WKT inputs, pinned dependencies |
+| [verification/](verification/) | Original digital checks and scoped exceptions, light mapping and charge/sleep calculations |
 
-## Important: incomplete public hardware source / 当前不是完整生产源
+The full core PCB and both decorative PCB layouts and their original manufacturing CAM are now published as part of the owner's integrated engineering design. [SOURCE_MANIFEST.json](SOURCE_MANIFEST.json) records exact original archive/layout and file checksums. The full mechanical assembly reconstruction archive, vendor original reference files, original media, and private procurement information are not part of this repository. No completed firmware or Android application was developed in this hardware-only revision.
 
-The complete R93AF PCB layout, full Gerber manufacturing files, standalone component-library collection, native decorative artwork/EDA projects, and full assembly source are **not in this public snapshot**. The exact PCB contains a directly TI-AN043-reference-derived IFA antenna layout whose publication permission in this CH592F implementation is not established. Native decorative source also includes a third-party EDA template asset and aircraft identifiers. Those materials are retained separately while the applicable rights are reviewed. There is no firmware or Android source in this hardware-only revision.
+## Third-party rights
 
-The public files are inspectable but **cannot be used as a complete manufacturing or assembly package**. See [release status](RELEASE_GATE.md) and [third-party rights](THIRD_PARTY_NOTICES.md). No original vendor datasheets, third-party reference photos or artwork, promotional music, private procurement records, or credentials are included.
+The PCB contains a TI AN043-reference-derived IFA antenna footprint, and native decoration projects contain a JLC EDA default template asset and aircraft identifiers. The owner has chosen to publish the exact integrated project layouts and CAM. The AeroLights license covers only the owner's own rights; it does **not** relicense third-party reference designs, trademarks, software/template assets or other third-party material, or attest to their independent permissions. The reference-derived material remains subject to applicable rights and terms. See [third-party notices](THIRD_PARTY_NOTICES.md) and [release status](RELEASE_GATE.md) for details before reuse, modification, redistribution, or manufacture. No original TI Gerber/DXF reference archive, vendor reference document, aircraft photographs, promotional music or private data is separately distributed.
 
-## Engineering state / 验证口径
+## Engineering status
 
-Original R93AF design checks: active ERC 0, active DRC 0, unconnected 0, schematic-board parity differences 0; the corresponding all-severity records contain 50 object-scoped ERC and 14 object-scoped DRC exceptions. These are original digital reports of the withheld exact board, not tests of a complete PCB in this repository. The original exact R93AF native PCB sha256 is `d9da91620c486eb2d986621830e7b428e7670638bd5a0b674bc0e58bf5f75343`. No real hardware production, battery safety, ingress protection (IP), optical, RF, or regulatory certification is asserted. See the original recorded evidence.
+Original R93AF digital checks: active ERC 0, active DRC 0, unconnected 0, schematic-board parity differences 0. All-severity reports preserve 50 object-scoped ERC and 14 object-scoped DRC exceptions; no whole rule categories were disabled. The original exact native PCB SHA-256 is `d9da91620c486eb2d986621830e7b428e7670638bd5a0b674bc0e58bf5f75343`. The frame-only isolated script was statically checked; its exported R93AF frame comes from the previously verified digital engineering build, not a newly measured sample.
 
-## License / 许可
+These are engineering sample files, not a manufacturing release, safety certification, or proof of real-world waterproofing or RF, battery, or optical performance. Physical validation and lawful manufacturing remain the recipient's responsibility.
+
+## License
 
 Copyright (c) 2026 eldon.
 
-[**AeroLights Non-Commercial Source License v1.0**](LICENSE) — a custom source-available license, not OSI-approved open source or OSHWA-certified hardware. Personal non-commercial study, modification, personal fabrication where permitted, and free same-license sharing are allowed on the terms of the license. Commercial manufacture, paid fabrication or assembly, group-buying services, sale, crowdfunding or commercial promotional use require prior written permission from the copyright owner. No rights in third-party materials are granted.
-
-仅已公开的权利人原创设计文件适用英文自定义许可，修改版须按同一许可分享；禁止收费代工、团购、销售或变相商业使用。原版工程数字审查不等于实物验证，当前公开范围不完整，不可直接用来下单生产。
+[**AeroLights Non-Commercial Source License v1.0**](LICENSE) — a custom non-commercial source-available license, **not** OSI-approved open source or OSHWA-certified open hardware. Personal non-commercial study, modification, personal fabrication where authorized, and free share-alike distribution are permitted under the license. Commercial manufacture, paid fabrication or assembly, group orders, sale, crowdfunding or commercial promotion require the owner's written authorization. The original English license governs; the [Chinese translation](LICENSE.zh-CN.md) is provided for reference. No other party's rights are granted.

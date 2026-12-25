@@ -1,0 +1,16 @@
+(footprint
+"SCTF_S1B_2016_4P"
+(version 20240108)
+(generator "AeroLights")
+(layer "F.Cu")
+(property "Reference" "REF**" (at 0 0) (layer "F.Fab") (effects (font (size 0.48 0.48) (thickness 0.075))))
+(property "Value" "SCTF_S1B_2016_4P" (at 0 0) (layer "F.Fab") hide (effects (font (size 0.48 0.48) (thickness 0.075))))
+(attr smd)
+(pad "1" smd rect (at -0.675 0.525) (size .85 .75) (layers "F.Cu" "F.Mask" "F.Paste"))
+(pad "2" smd rect (at 0.675 0.525) (size .85 .75) (layers "F.Cu" "F.Mask" "F.Paste"))
+(pad "3" smd rect (at 0.675 -0.525) (size .85 .75) (layers "F.Cu" "F.Mask" "F.Paste"))
+(pad "4" smd rect (at -0.675 -0.525) (size .85 .75) (layers "F.Cu" "F.Mask" "F.Paste"))
+(fp_rect (start -1 -0.8) (end 1 0.8) (stroke (width .06) (type default)) (fill no) (layer "F.Fab") (uuid "556f454a-97d8-5feb-8105-c525aabb8d6e"))
+(fp_rect (start -1.4 -1.2) (end 1.4 1.2) (stroke (width .06) (type default)) (fill no) (layer "F.CrtYd") (uuid "1a19405e-dee5-5498-b4e6-97da73aeb013"))
+(model "${KIPRJMOD}/AL.3dshapes/SX1B32.000F0810F30_NOMINAL_P3_2p0x1p6x0p45.step" (offset (xyz 0 0 .05)) (scale (xyz 1 1 1)) (rotate (xyz 0 0 0)))
+)

@@ -1,0 +1,13 @@
+(footprint
+"SEM_0402_15"
+(version 20240108)
+(generator "AeroLights")
+(layer "F.Cu")
+(property "Reference" "REF**" (at 0 0) (layer "F.Fab") (effects (font (size 0.48 0.48) (thickness 0.075))))
+(property "Value" "SEM_0402_15" (at 0 0) (layer "F.Fab") hide (effects (font (size 0.48 0.48) (thickness 0.075))))
+(attr smd)
+(pad "1" smd rect (at -0.5 0) (size 0.56 0.65) (layers "F.Cu" "F.Mask" "F.Paste"))
+(pad "2" smd rect (at 0.5 0) (size 0.56 0.65) (layers "F.Cu" "F.Mask" "F.Paste"))
+(fp_rect (start -0.5 -0.25) (end 0.5 0.25) (stroke (width .06) (type default)) (fill no) (layer "F.Fab") (uuid "2af2a3ae-7f76-5fd3-93bc-3ab99756034a"))
+(fp_rect (start -0.93 -0.475) (end 0.93 0.475) (stroke (width .06) (type default)) (fill no) (layer "F.CrtYd") (uuid "2fa7c4de-d46b-5b0a-85ea-b5288752f4a7"))
+)

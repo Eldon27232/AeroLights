@@ -1,0 +1,14 @@
+(footprint
+"Everlight_19_219GHC_K2"
+(version 20240108)
+(generator "AeroLights")
+(layer "F.Cu")
+(property "Reference" "REF**" (at 0 0 0) (layer "F.Fab") (uuid "be04df19-fa72-4096-a15b-68f35fb7839f") (effects (font (size 0.48 0.48) (thickness 0.075))))
+(property "Value" "Everlight_19_219GHC_K2" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "770c763a-e4f0-4668-958d-f9ca6b09e1ed") (effects (font (size 0.48 0.48) (thickness 0.075))))
+(attr smd)
+(fp_rect (start -0.8 -0.4) (end 0.8 0.4) (stroke (width .07) (type default)) (fill none) (layer "F.Fab"))
+(fp_line (start -0.8 -0.3) (end -0.8 0.3) (stroke (width .07) (type default)) (layer "F.Fab"))
+(fp_rect (start -0.87 -0.47) (end 0.87 0.47) (stroke (width .05) (type default)) (fill none) (layer "F.CrtYd"))
+(pad "1" smd rect (at 0.565 0) (size 0.4 0.7) (layers "F.Cu" "F.Mask" "F.Paste"))
+(pad "2" smd rect (at -0.565 0) (size 0.4 0.8) (layers "F.Cu" "F.Mask" "F.Paste"))
+)

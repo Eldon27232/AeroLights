@@ -1,0 +1,16 @@
+(footprint
+"R89_SGM2040_UTDFN4"
+(version 20241229)
+(generator "AeroLights")
+(layer "F.Cu")
+(descr "SGM2040 p14 UTDFN 1x1-4AL; chamfered corner lands, no EP")
+(property "Reference" "REF**" (at 0 0) (layer "F.Fab") (hide yes) (effects (font (size .5 .5) (thickness .08))))
+(property "Value" "R89_SGM2040_UTDFN4" (at 0 0) (layer "F.Fab") (hide yes) (effects (font (size .5 .5) (thickness .08))))
+(attr smd)
+(fp_rect (start -0.525 -0.525) (end 0.525 0.525) (stroke (width .06) (type default)) (fill no) (layer "F.Fab"))
+(fp_rect (start -0.8 -0.9) (end 0.8 0.9) (stroke (width .06) (type default)) (fill no) (layer "F.CrtYd"))
+(pad "1" smd custom (at -0.36 0.4275) (size .10 .10) (layers "F.Cu" "F.Paste" "F.Mask") (options (clearance outline) (anchor circle)) (primitives (gr_poly (pts (xy -0.16 -0.2225) (xy -0.09 -0.2225) (xy 0.16 0.0275) (xy 0.16 0.2225) (xy -0.09 0.2225) (xy -0.09 -0.1225) (xy -0.16 -0.1225)) (width 0) (fill yes))))
+(pad "2" smd custom (at 0.325 0.45) (size .10 .10) (layers "F.Cu" "F.Paste" "F.Mask") (options (clearance outline) (anchor circle)) (primitives (gr_poly (pts (xy -0.125 -0.02) (xy 0.125 -0.2) (xy 0.125 0.2) (xy -0.125 0.2)) (width 0) (fill yes))))
+(pad "3" smd custom (at 0.325 -0.45) (size .10 .10) (layers "F.Cu" "F.Paste" "F.Mask") (options (clearance outline) (anchor circle)) (primitives (gr_poly (pts (xy -0.125 -0.2) (xy 0.125 -0.2) (xy 0.125 0.2) (xy -0.125 0.02)) (width 0) (fill yes))))
+(pad "4" smd custom (at -0.325 -0.45) (size .10 .10) (layers "F.Cu" "F.Paste" "F.Mask") (options (clearance outline) (anchor circle)) (primitives (gr_poly (pts (xy -0.125 -0.2) (xy 0.125 -0.2) (xy 0.125 0.02) (xy -0.125 0.2)) (width 0) (fill yes))))
+)

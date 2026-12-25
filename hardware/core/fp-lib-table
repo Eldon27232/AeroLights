@@ -1,0 +1,4 @@
+(fp_lib_table
+(version 7)
+(lib (name "AL") (type "KiCad") (uri "${KIPRJMOD}/AL.pretty") (options "") (descr "AeroLights panel footprints"))
+)

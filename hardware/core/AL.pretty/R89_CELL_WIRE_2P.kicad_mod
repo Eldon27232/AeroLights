@@ -1,0 +1,14 @@
+(footprint
+"R89_CELL_WIRE_2P"
+(version 20241229)
+(generator "AeroLights")
+(layer "F.Cu")
+(descr "Raw battery two insulated pigtail solder lands; postassembly no paste, not supplier pouch footprint")
+(property "Reference" "REF**" (at 0 0) (layer "F.Fab") (hide yes) (effects (font (size .5 .5) (thickness .08))))
+(property "Value" "R89_CELL_WIRE_2P" (at 0 0) (layer "F.Fab") (hide yes) (effects (font (size .5 .5) (thickness .08))))
+(attr exclude_from_pos_files)
+(fp_rect (start -3.1 -1.4) (end 3.1 1.4) (stroke (width .06) (type default)) (fill no) (layer "F.Fab"))
+(fp_rect (start -3.3 -1.6) (end 3.3 1.6) (stroke (width .06) (type default)) (fill no) (layer "F.CrtYd"))
+(pad "1" smd roundrect (at -2 0 0) (size 2 2) (layers "F.Cu" "F.Mask") (roundrect_rratio 0.17))
+(pad "2" smd roundrect (at 2 0 0) (size 2 2) (layers "F.Cu" "F.Mask") (roundrect_rratio 0.17))
+)
