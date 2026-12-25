@@ -1,0 +1,13 @@
+(version 1)
+
+(rule "HQ ordinary THT anchor annular 8mil"
+ (condition "A.Type == 'Pad' && A.Pad_Type == 'Through-hole'")
+ (constraint annular_width (min 0.2032mm)))
+
+# Ordinary HQ CNC copper-to-edge .20mm documented capability, but preserve .25mm
+# across the entire existing design except two exact soldered mechanical anchor pads.
+(rule "R93 default robust copper-to-milled-edge 0.25mm"
+ (constraint edge_clearance (min 0.25mm)))
+(rule "R93 SW1 two through-hole mechanical anchors HQ ordinary CNC 0.20mm"
+ (condition "(A.Type == 'Pad' && A.Reference == 'SW1' && A.Pad_Type == 'Through-hole' && (A.Pad_Number == '5' || A.Pad_Number == '6')) || (B.Type == 'Pad' && B.Reference == 'SW1' && B.Pad_Type == 'Through-hole' && (B.Pad_Number == '5' || B.Pad_Number == '6'))")
+ (constraint edge_clearance (min 0.20mm)))

@@ -1,0 +1,66 @@
+{
+  "pcb_sha": "d9da91620c486eb2d986621830e7b428e7670638bd5a0b674bc0e58bf5f75343",
+  "xml_sha": "6d6aa0f83a6ef3044591594c3725cb653f0b4b3556b54fc4f0c2dc0722211403",
+  "serial_order": [
+    "U8",
+    "U9",
+    "U4",
+    "U5",
+    "U7",
+    "U6",
+    "U13",
+    "U12"
+  ],
+  "64_unique_drive_outputs": true,
+  "faces": {
+    "F.Cu": 32,
+    "B.Cu": 32
+  },
+  "driver_channel_counts": {
+    "U8": 8,
+    "U12": 8,
+    "U9": 8,
+    "U6": 8,
+    "U13": 8,
+    "U5": 8,
+    "U7": 8,
+    "U4": 8
+  },
+  "series_limit_values": {
+    "2k": 55,
+    "2.2k": 9
+  },
+  "actual_zero_jumpers": {
+    "R142": [
+      "LED_SR_OE_ENABLE",
+      "LED_SR_OE_GATE_LOCAL"
+    ],
+    "R160": [
+      "VLED_D39_LOCAL",
+      "VLED"
+    ],
+    "R162": [
+      "Q29_LAMP_LOCAL",
+      "Q29"
+    ],
+    "R164": [
+      "VLED",
+      "VLED_C"
+    ],
+    "R165": [
+      "VLED",
+      "VLED_D"
+    ],
+    "R60": [
+      "NFC_A",
+      "NFC_T"
+    ]
+  },
+  "drive_jumpers": {
+    "Q29": "R162"
+  },
+  "supply_jumpers": {
+    "D39": "R160"
+  },
+  "scope": "Actual editable schematic netlist+native pad parity topology with explicit zero-ohm graph; not by itself physical continuity or firmware acceptance."
+}

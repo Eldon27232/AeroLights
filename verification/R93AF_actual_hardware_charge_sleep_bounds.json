@@ -1,0 +1,83 @@
+{
+  "pcb_sha256": "d9da91620c486eb2d986621830e7b428e7670638bd5a0b674bc0e58bf5f75343",
+  "xml_sha256": "6d6aa0f83a6ef3044591594c3725cb653f0b4b3556b54fc4f0c2dc0722211403",
+  "real_net_checked": 60,
+  "charge": {
+    "IC": "TP4056-42-EMSOP8 / 4.2V / RPROG 30k",
+    "RPROG": "30k",
+    "manufacturer_table_nominal_mA_at_30k": 50,
+    "CV_target_V": 4.2,
+    "nominal_CV_range_if_OEM_1pct": [
+      4.158,
+      4.242
+    ],
+    "SL197_overcharge_25C_conditional_V": [
+      4.25,
+      4.3
+    ],
+    "SL197_overdischarge_conditional_V": [
+      2.72,
+      2.88
+    ],
+    "cell_recommended_charge_V": 4.2,
+    "cell_recommended_discharge_cutoff_V": 2.75,
+    "UFX023540_manufacturer_typical_capacity_mAh": 200,
+    "cell_standard_chg_dis_mA": 100,
+    "USB_system_power_disabled_hardware_Q1": true,
+    "thermal_note": "TP linear dissipation approximately (5.25-3.0)*.05=.1125W, excludes other paths; as worst table current not bounded at 30k, measure actual across temp. No thermal chamber/pouch test done.",
+    "temperature": {
+      "cold": {
+        "nominal_C": 2.702371734442522,
+        "conditional_C": [
+          1.1277866683630577,
+          4.239067628222585
+        ]
+      },
+      "hot": {
+        "nominal_C": 40.86323269829461,
+        "conditional_C": [
+          38.714325495737,
+          43.14426667478409
+        ]
+      }
+    },
+    "ntc_open_voltage_ratio_nominal": 0.13333333333333333,
+    "ntc_short_voltage_ratio_nominal": 1,
+    "temperature_limit_scope": "R25/B and fixed resistors ±1% model; threshold table 43–45 and80–82%; local VIN/GND drop/bias, adhesive thermal response and tolerance require sample. Direct TEMP-to-GND disables temperature detection per OEM; not claim every fault safe."
+  },
+  "standby": {
+    "known_typ_partial_uA": 4.902,
+    "sum_listed_upper_at_separate_conditions_uA": 12.8,
+    "add_CH592_typ_only_to_conditional_upper_uA": 13.5,
+    "remaining_to_25_uA_known_listed_terms": 12.2,
+    "one_year_200mAh_ideal_max_avg_uA": 22.831050228310502,
+    "ideal_days_at25uA": 333.3333333333333,
+    "scope": "partial, mixed OEM conditions; actual all-temperature max not guaranteed, no firmware or measurement"
+  },
+  "mcu_voltage": {
+    "CH592F_recommended_VDD33_V": [
+      1.75,
+      3.6
+    ],
+    "CH592F_LVR_25C_V": [
+      1.3,
+      1.75
+    ],
+    "HC595_recommended_min_V": 2.0,
+    "RT9080_OUT_V": 3.3,
+    "future_SW_cutoff_suggestion_VSYS_V": 3.0,
+    "scope": "LVR is MCU last-resort reset, not 2.75V battery cutoff and no guarantee white/green output at low rail. Future firmware must turn off LED rail under low VSYS, disable high precision sleep monitor, invert DATA/CLK/LAT logical polarity, hold OE off until known bits. No firmware delivered."
+  },
+  "open_drain": {
+    "inverted": [
+      "LED_SR_DATA→LED_HW_DATA",
+      "LED_SR_CLK→LED_HW_CLK",
+      "LED_SR_LATCH→LED_HW_LATCH"
+    ],
+    "R_DATA_ohm": 5100,
+    "R_CLK_LATCH_ohm_each": 2000,
+    "max_nominal_static_pullups_at3p3mA": 3.9470588235294115,
+    "source_power_default": "TPS22919 EN external R21 pulldown, Q2 OE separate default high via VLED; switched rail no direct MCU clamp feed"
+  },
+  "conditions": "electrical CAD netlist/conditions only; analog actual PVT, thermal, waterproof, RF, idle and battery runtime are first-piece tests"
+}

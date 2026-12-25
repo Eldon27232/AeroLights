@@ -1,0 +1,5 @@
+# Actual test environment Python 3.12.14, OpenCASCADE OCP 7.9.3.1.
+cadquery-ocp==7.9.3.1
+numpy==2.3.5
+shapely==2.2.0
+trimesh==5.2.6

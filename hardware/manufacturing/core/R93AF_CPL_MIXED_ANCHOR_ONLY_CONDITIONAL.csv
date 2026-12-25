@@ -1,0 +1,3 @@
+﻿位号,型号,华秋编码,封装,PosX_mm,PosY_mm,Rot_deg,Side,实际工序,机械基准,release_status
+J2,TYPE-C-31-M-13B,G11946289,AL:R92_HRO_31_M_13B_16P_B_NORMAL,8.450000,-0.200000,0.000000,bottom,MIXED_SMT_PTH_ANCHOR,"J2 mouth anchor at (8.45,.20), B angle0, not nozzle centroid",CONDITIONAL_NOT_FOR_FAB
+SW1,SKTGLBE010,G4244963,AL:Alps_SKTGLBE010_mid,50.550000,-61.050000,0.000000,top,MIXED_SMT_PTH_ANCHOR,SW1 actuator / half-sink anchor,CONDITIONAL_NOT_FOR_FAB

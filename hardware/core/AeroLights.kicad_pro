@@ -1,0 +1,317 @@
+{
+  "board": {
+    "design_settings": {
+      "rules": {
+        "min_clearance": 0.127,
+        "min_track_width": 0.127,
+        "min_via_diameter": 0.6,
+        "min_via_annular_width": 0.15,
+        "min_through_hole_diameter": 0.3,
+        "min_hole_clearance": 0.18,
+        "min_hole_to_hole": 0.305,
+        "min_copper_edge_clearance": 0.2,
+        "min_text_height": 0.6,
+        "min_text_thickness": 0.1,
+        "min_silk_clearance": 0.1
+      },
+      "rule_severities": {
+        "missing_courtyard": "warning",
+        "track_not_centered_on_via": "warning",
+        "tuning_profile_track_geometries": "warning",
+        "footprint_filters_mismatch": "warning",
+        "footprint_type_mismatch": "warning"
+      },
+      "drc_exclusions": [
+        [
+          "missing_courtyard|13800000|23100000|01ef1536-1563-4006-b2a9-6089dcd72237|00000000-0000-0000-0000-000000000000",
+          "TP8: Bare copper electrical test access; not a mounted body and no SMT/PTH component to place."
+        ],
+        [
+          "missing_courtyard|14925000|26523690|5acaeac9-cccc-4e79-a22b-ed93127007d6|00000000-0000-0000-0000-000000000000",
+          "TP6: Bare copper electrical test access; not a mounted body and no SMT/PTH component to place."
+        ],
+        [
+          "missing_courtyard|13200000|24800000|5db9ee32-c6bf-4eda-8f78-2f19e96124f4|00000000-0000-0000-0000-000000000000",
+          "TP2: Bare copper electrical test access; not a mounted body and no SMT/PTH component to place."
+        ],
+        [
+          "missing_courtyard|21000000|37500000|834acc5f-3bcf-4408-9e29-5709e12e3b08|00000000-0000-0000-0000-000000000000",
+          "TP1: Bare copper electrical test access; not a mounted body and no SMT/PTH component to place."
+        ],
+        [
+          "missing_courtyard|7432580|38135870|a37c7fea-67fe-46c1-a3b4-a5aeed1e3af3|00000000-0000-0000-0000-000000000000",
+          "ANT1: PCB copper-only printed antenna/inductor (no mounted body and no SMT); physical conductor/keepout independently verified."
+        ],
+        [
+          "missing_courtyard|15050000|24780000|d3378b84-81cf-4cb2-8dd0-b840493079db|00000000-0000-0000-0000-000000000000",
+          "TP7: Bare copper electrical test access; not a mounted body and no SMT/PTH component to place."
+        ],
+        [
+          "missing_courtyard|17955000|15450000|dd0f2b47-8128-5664-9e64-c7ee80ce184d|00000000-0000-0000-0000-000000000000",
+          "L5: PCB copper-only printed antenna/inductor (no mounted body and no SMT); physical conductor/keepout independently verified."
+        ],
+        [
+          "missing_courtyard|24000000|22700000|f8192a51-b95e-402f-8ea1-d18c830cc4a9|00000000-0000-0000-0000-000000000000",
+          "TP4: Bare copper electrical test access; not a mounted body and no SMT/PTH component to place."
+        ],
+        [
+          "missing_courtyard|19370000|27700000|59d6ef4a-d971-43dd-8949-8da1c18577e3|00000000-0000-0000-0000-000000000000",
+          "TP3: Bare copper electrical test access; not a mounted body and no SMT/PTH component to place."
+        ],
+        [
+          "missing_courtyard|24800000|23000000|61060e0d-588d-4fcc-8d35-03c8f6b29cde|00000000-0000-0000-0000-000000000000",
+          "TP5: Bare copper electrical test access; not a mounted body and no SMT/PTH component to place."
+        ],
+        [
+          "footprint_type_mismatch|50550000|61050000|c51b8c0b-7187-4915-8719-2bd8da6ba392|00000000-0000-0000-0000-000000000000",
+          "SW1: Intentional mixed SMT contacts plus mechanical plated anchor slots/pins; actual fabrication and separate mixed-anchor order/CPL checked, preserve both pad technologies."
+        ],
+        [
+          "footprint_type_mismatch|8450000|200000|fd7d0bf0-c93e-5f9b-a26e-199fae42f1c6|00000000-0000-0000-0000-000000000000",
+          "J2: Intentional mixed SMT contacts plus mechanical plated anchor slots/pins; actual fabrication and separate mixed-anchor order/CPL checked, preserve both pad technologies."
+        ],
+        [
+          "solder_mask_bridge|48435000|58850000|3678e151-b40f-505f-8ba7-4c7065042e4e|93a23224-139d-5f03-b402-f4d7a57bfd58",
+          "Intentional SW1 mechanical-anchor-only common solder-mask opening, OEM circuit only signal pads 1 and 2; separate electrically unused mounting lands. Original copper/paste/PTH/opening coverage unaltered; new exposed area .0278974 mm2 FR4 only, actual zero newly exposed Cu and >=1.349mm from KEY/GND signal copper. Exact two native polygon/anchor UUIDs and actual collision marker only."
+        ],
+        [
+          "solder_mask_bridge|53016000|58850000|c59585c5-0798-51d9-b425-d36d2f072176|44e2909e-902b-57b5-8b4f-b3af3a5d7b3c",
+          "Intentional SW1 mechanical-anchor-only common solder-mask opening, OEM circuit only signal pads 1 and 2; separate electrically unused mounting lands. Original copper/paste/PTH/opening coverage unaltered; new exposed area .0278974 mm2 FR4 only, actual zero newly exposed Cu and >=1.349mm from KEY/GND signal copper. Exact two native polygon/anchor UUIDs and actual collision marker only."
+        ]
+      ]
+    }
+  },
+  "net_settings": {
+    "classes": [
+      {
+        "name": "Default",
+        "clearance": 0.127,
+        "track_width": 0.2,
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "diff_pair_gap": 0.2,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2
+      }
+    ]
+  },
+  "meta": {
+    "filename": "AeroLights.kicad_pro",
+    "version": 1
+  },
+  "erc": {
+    "rule_severities": {
+      "single_global_label": "warning",
+      "four_way_junction": "warning",
+      "simulation_model_issue": "warning",
+      "footprint_filter": "warning"
+    },
+    "erc_exclusions": [
+      [
+        "single_global_label|1257300|1803400|07ccd7f8-5296-52d8-b5ea-1faf10846280|00000000-0000-0000-0000-000000000000|/71e846e5-8fab-5767-90c9-404a7aceb206|/71e846e5-8fab-5767-90c9-404a7aceb206|",
+        "K19 names an intentionally unique wired net. Native pins D20.1, R31.1. Preserve global net identity and no dangling terminals."
+      ],
+      [
+        "single_global_label|1257300|1879600|a292c18a-04da-5ef6-ae9f-091d6bdb4ea9|00000000-0000-0000-0000-000000000000|/71e846e5-8fab-5767-90c9-404a7aceb206|/71e846e5-8fab-5767-90c9-404a7aceb206|",
+        "K44 names an intentionally unique wired net. Native pins D45.1, R56.1. Preserve global net identity and no dangling terminals."
+      ],
+      [
+        "single_global_label|1257300|1955800|fb58fe27-057f-514a-b519-4e9ae6c54314|00000000-0000-0000-0000-000000000000|/71e846e5-8fab-5767-90c9-404a7aceb206|/71e846e5-8fab-5767-90c9-404a7aceb206|",
+        "K42 names an intentionally unique wired net. Native pins D43.1, R54.1. Preserve global net identity and no dangling terminals."
+      ],
+      [
+        "single_global_label|1257300|2032000|f2c32b36-2df2-56a9-9671-5220194e54d2|00000000-0000-0000-0000-000000000000|/71e846e5-8fab-5767-90c9-404a7aceb206|/71e846e5-8fab-5767-90c9-404a7aceb206|",
+        "K15 names an intentionally unique wired net. Native pins D16.1, R16.1. Preserve global net identity and no dangling terminals."
+      ],
+      [
+        "single_global_label|1257300|2108200|7574037d-6898-53f7-aaba-639e09249c00|00000000-0000-0000-0000-000000000000|/71e846e5-8fab-5767-90c9-404a7aceb206|/71e846e5-8fab-5767-90c9-404a7aceb206|",
+        "K40 names an intentionally unique wired net. Native pins D41.1, R52.1. Preserve global net identity and no dangling terminals."
+      ],
+      [
+        "single_global_label|1257300|2184400|606b5eab-32d5-5d72-a193-746204fd2484|00000000-0000-0000-0000-000000000000|/71e846e5-8fab-5767-90c9-404a7aceb206|/71e846e5-8fab-5767-90c9-404a7aceb206|",
+        "K06 names an intentionally unique wired net. Native pins D7.1, R7.1. Preserve global net identity and no dangling terminals."
+      ],
+      [
+        "single_global_label|1257300|2260600|acf40d5d-56af-5b86-a65e-703ffa7f73ea|00000000-0000-0000-0000-000000000000|/71e846e5-8fab-5767-90c9-404a7aceb206|/71e846e5-8fab-5767-90c9-404a7aceb206|",
+        "K07 names an intentionally unique wired net. Native pins D8.1, R8.1. Preserve global net identity and no dangling terminals."
+      ],
+      [
+        "single_global_label|1257300|2336800|efc9848b-eef0-5c6d-bfa6-9a3e76fbb341|00000000-0000-0000-0000-000000000000|/71e846e5-8fab-5767-90c9-404a7aceb206|/71e846e5-8fab-5767-90c9-404a7aceb206|",
+        "K11 names an intentionally unique wired net. Native pins D12.1, R12.1. Preserve global net identity and no dangling terminals."
+      ],
+      [
+        "single_global_label|1257300|2794000|2c2ee1ac-d6e0-524c-aa1f-d4431025c2f7|00000000-0000-0000-0000-000000000000|/71e846e5-8fab-5767-90c9-404a7aceb206|/71e846e5-8fab-5767-90c9-404a7aceb206|",
+        "K12 names an intentionally unique wired net. Native pins D13.1, R13.1. Preserve global net identity and no dangling terminals."
+      ],
+      [
+        "single_global_label|1257300|2870200|91c8878b-bcad-5d62-bab7-4448dbac2443|00000000-0000-0000-0000-000000000000|/71e846e5-8fab-5767-90c9-404a7aceb206|/71e846e5-8fab-5767-90c9-404a7aceb206|",
+        "K45 names an intentionally unique wired net. Native pins D46.1, R57.1. Preserve global net identity and no dangling terminals."
+      ],
+      [
+        "single_global_label|1257300|2946400|a1a1f744-2f23-5e97-9dee-7c777b1f874e|00000000-0000-0000-0000-000000000000|/71e846e5-8fab-5767-90c9-404a7aceb206|/71e846e5-8fab-5767-90c9-404a7aceb206|",
+        "K25 names an intentionally unique wired net. Native pins D26.1, R37.1. Preserve global net identity and no dangling terminals."
+      ],
+      [
+        "single_global_label|1257300|3022600|8e1ff584-c11a-54b5-8606-3442d242c966|00000000-0000-0000-0000-000000000000|/71e846e5-8fab-5767-90c9-404a7aceb206|/71e846e5-8fab-5767-90c9-404a7aceb206|",
+        "K26 names an intentionally unique wired net. Native pins D27.1, R38.1. Preserve global net identity and no dangling terminals."
+      ],
+      [
+        "single_global_label|1257300|3098800|5bd8288a-a423-57bc-a640-79734f963e61|00000000-0000-0000-0000-000000000000|/71e846e5-8fab-5767-90c9-404a7aceb206|/71e846e5-8fab-5767-90c9-404a7aceb206|",
+        "K33 names an intentionally unique wired net. Native pins D34.1, R45.1. Preserve global net identity and no dangling terminals."
+      ],
+      [
+        "single_global_label|1257300|3175000|bda5826d-381a-561a-b48e-1ffe93e72324|00000000-0000-0000-0000-000000000000|/71e846e5-8fab-5767-90c9-404a7aceb206|/71e846e5-8fab-5767-90c9-404a7aceb206|",
+        "K36 names an intentionally unique wired net. Native pins D37.1, R48.1. Preserve global net identity and no dangling terminals."
+      ],
+      [
+        "single_global_label|1257300|3251200|a590a315-4869-5bf3-9ef3-6cb5fe2609d8|00000000-0000-0000-0000-000000000000|/71e846e5-8fab-5767-90c9-404a7aceb206|/71e846e5-8fab-5767-90c9-404a7aceb206|",
+        "K38 names an intentionally unique wired net. Native pins D39.1, R50.1. Preserve global net identity and no dangling terminals."
+      ],
+      [
+        "single_global_label|1257300|3327400|103b4d09-eea1-5983-892f-edf1b7017e1d|00000000-0000-0000-0000-000000000000|/71e846e5-8fab-5767-90c9-404a7aceb206|/71e846e5-8fab-5767-90c9-404a7aceb206|",
+        "K37 names an intentionally unique wired net. Native pins D38.1, R49.1. Preserve global net identity and no dangling terminals."
+      ],
+      [
+        "single_global_label|2908300|1320800|db66743a-69ca-5541-b9fc-74da62bd0d73|00000000-0000-0000-0000-000000000000|/71e846e5-8fab-5767-90c9-404a7aceb206|/71e846e5-8fab-5767-90c9-404a7aceb206|",
+        "RF_T names an intentionally unique wired net. Native pins C16.2, L3.1, L4.1. Preserve global net identity and no dangling terminals."
+      ],
+      [
+        "single_global_label|3136900|1803400|9315228a-e1de-52e5-abd8-2a4b7aa1733d|00000000-0000-0000-0000-000000000000|/71e846e5-8fab-5767-90c9-404a7aceb206|/71e846e5-8fab-5767-90c9-404a7aceb206|",
+        "K04 names an intentionally unique wired net. Native pins D5.1, R5.1. Preserve global net identity and no dangling terminals."
+      ],
+      [
+        "single_global_label|3136900|1879600|ac9a6846-75ef-50e6-8406-20aaf23c1d3f|00000000-0000-0000-0000-000000000000|/71e846e5-8fab-5767-90c9-404a7aceb206|/71e846e5-8fab-5767-90c9-404a7aceb206|",
+        "K29 names an intentionally unique wired net. Native pins D30.1, R41.1. Preserve global net identity and no dangling terminals."
+      ],
+      [
+        "single_global_label|3136900|1955800|ba0586d1-fad8-5c60-82bd-658c289b11cf|00000000-0000-0000-0000-000000000000|/71e846e5-8fab-5767-90c9-404a7aceb206|/71e846e5-8fab-5767-90c9-404a7aceb206|",
+        "K16 names an intentionally unique wired net. Native pins D17.1, R17.1. Preserve global net identity and no dangling terminals."
+      ],
+      [
+        "single_global_label|3136900|2032000|2bebeb86-e926-54d0-bfad-20789bea610c|00000000-0000-0000-0000-000000000000|/71e846e5-8fab-5767-90c9-404a7aceb206|/71e846e5-8fab-5767-90c9-404a7aceb206|",
+        "K47 names an intentionally unique wired net. Native pins D48.1, R59.1. Preserve global net identity and no dangling terminals."
+      ],
+      [
+        "single_global_label|3136900|2108200|7dce6317-bf7a-51c5-bc8b-3803b3479300|00000000-0000-0000-0000-000000000000|/71e846e5-8fab-5767-90c9-404a7aceb206|/71e846e5-8fab-5767-90c9-404a7aceb206|",
+        "K18 names an intentionally unique wired net. Native pins D19.1, R30.1. Preserve global net identity and no dangling terminals."
+      ],
+      [
+        "single_global_label|3136900|2184400|4c875c58-999b-5783-b84e-7cc399039c8f|00000000-0000-0000-0000-000000000000|/71e846e5-8fab-5767-90c9-404a7aceb206|/71e846e5-8fab-5767-90c9-404a7aceb206|",
+        "K21 names an intentionally unique wired net. Native pins D22.1, R33.1. Preserve global net identity and no dangling terminals."
+      ],
+      [
+        "single_global_label|3136900|2260600|8bd321a5-276e-5ad8-abe7-b24a92a67170|00000000-0000-0000-0000-000000000000|/71e846e5-8fab-5767-90c9-404a7aceb206|/71e846e5-8fab-5767-90c9-404a7aceb206|",
+        "K46 names an intentionally unique wired net. Native pins D47.1, R58.1. Preserve global net identity and no dangling terminals."
+      ],
+      [
+        "single_global_label|3136900|2336800|e3c0e657-1c27-5666-a742-f4eb10b634f6|00000000-0000-0000-0000-000000000000|/71e846e5-8fab-5767-90c9-404a7aceb206|/71e846e5-8fab-5767-90c9-404a7aceb206|",
+        "K23 names an intentionally unique wired net. Native pins D24.1, R35.1. Preserve global net identity and no dangling terminals."
+      ],
+      [
+        "single_global_label|3136900|2794000|69ec0439-d3c5-5059-8b4c-c89e54d30520|00000000-0000-0000-0000-000000000000|/71e846e5-8fab-5767-90c9-404a7aceb206|/71e846e5-8fab-5767-90c9-404a7aceb206|",
+        "K35 names an intentionally unique wired net. Native pins D36.1, R47.1. Preserve global net identity and no dangling terminals."
+      ],
+      [
+        "single_global_label|3136900|2870200|08b04bb2-6a43-54ec-9ee6-047a1ff760e5|00000000-0000-0000-0000-000000000000|/71e846e5-8fab-5767-90c9-404a7aceb206|/71e846e5-8fab-5767-90c9-404a7aceb206|",
+        "K43 names an intentionally unique wired net. Native pins D44.1, R55.1. Preserve global net identity and no dangling terminals."
+      ],
+      [
+        "single_global_label|3136900|2946400|a9d48e84-13c0-5cad-a3c5-26b6205d47f2|00000000-0000-0000-0000-000000000000|/71e846e5-8fab-5767-90c9-404a7aceb206|/71e846e5-8fab-5767-90c9-404a7aceb206|",
+        "K09 names an intentionally unique wired net. Native pins D10.1, R10.1. Preserve global net identity and no dangling terminals."
+      ],
+      [
+        "single_global_label|3136900|3022600|75802502-832e-5b33-9d0c-5a580c4faa3c|00000000-0000-0000-0000-000000000000|/71e846e5-8fab-5767-90c9-404a7aceb206|/71e846e5-8fab-5767-90c9-404a7aceb206|",
+        "K41 names an intentionally unique wired net. Native pins D42.1, R53.1. Preserve global net identity and no dangling terminals."
+      ],
+      [
+        "single_global_label|3136900|3098800|2a3c3eae-7a83-567b-bf3b-1afb03b26628|00000000-0000-0000-0000-000000000000|/71e846e5-8fab-5767-90c9-404a7aceb206|/71e846e5-8fab-5767-90c9-404a7aceb206|",
+        "K17 names an intentionally unique wired net. Native pins D18.1, R18.1. Preserve global net identity and no dangling terminals."
+      ],
+      [
+        "single_global_label|3136900|3175000|0628c021-d487-59fa-9219-1beef8296483|00000000-0000-0000-0000-000000000000|/71e846e5-8fab-5767-90c9-404a7aceb206|/71e846e5-8fab-5767-90c9-404a7aceb206|",
+        "K22 names an intentionally unique wired net. Native pins D23.1, R34.1. Preserve global net identity and no dangling terminals."
+      ],
+      [
+        "single_global_label|3136900|3251200|7722f198-d8ff-5ea6-be20-6b5281a7ad85|00000000-0000-0000-0000-000000000000|/71e846e5-8fab-5767-90c9-404a7aceb206|/71e846e5-8fab-5767-90c9-404a7aceb206|",
+        "K24 names an intentionally unique wired net. Native pins D25.1, R36.1. Preserve global net identity and no dangling terminals."
+      ],
+      [
+        "single_global_label|3136900|3327400|3124051f-8181-56c8-b43c-8ccbbb01284f|00000000-0000-0000-0000-000000000000|/71e846e5-8fab-5767-90c9-404a7aceb206|/71e846e5-8fab-5767-90c9-404a7aceb206|",
+        "K02 names an intentionally unique wired net. Native pins D3.1, R3.1. Preserve global net identity and no dangling terminals."
+      ],
+      [
+        "single_global_label|3365500|1308100|3920b0d6-553d-59f4-b033-0f44701f2b2b|00000000-0000-0000-0000-000000000000|/71e846e5-8fab-5767-90c9-404a7aceb206|/71e846e5-8fab-5767-90c9-404a7aceb206|",
+        "ANT names an intentionally unique wired net. Native pins ANT1.1, L4.2. Preserve global net identity and no dangling terminals."
+      ],
+      [
+        "single_global_label|5016500|1803400|43d00f2e-a5ad-58bb-861b-b6b28a5443c5|00000000-0000-0000-0000-000000000000|/71e846e5-8fab-5767-90c9-404a7aceb206|/71e846e5-8fab-5767-90c9-404a7aceb206|",
+        "K08 names an intentionally unique wired net. Native pins D9.1, R9.1. Preserve global net identity and no dangling terminals."
+      ],
+      [
+        "single_global_label|5016500|1879600|136a7727-3ccc-58d6-bba7-0ae28e88682f|00000000-0000-0000-0000-000000000000|/71e846e5-8fab-5767-90c9-404a7aceb206|/71e846e5-8fab-5767-90c9-404a7aceb206|",
+        "K00 names an intentionally unique wired net. Native pins D1.2, R1.1. Preserve global net identity and no dangling terminals."
+      ],
+      [
+        "single_global_label|5016500|1955800|fa938fe1-4d29-5e8e-a9a0-b2fbf92be635|00000000-0000-0000-0000-000000000000|/71e846e5-8fab-5767-90c9-404a7aceb206|/71e846e5-8fab-5767-90c9-404a7aceb206|",
+        "K01 names an intentionally unique wired net. Native pins D2.1, R2.1. Preserve global net identity and no dangling terminals."
+      ],
+      [
+        "single_global_label|5016500|2032000|ebeefa73-37c1-5550-9ec4-a5bc1f479f50|00000000-0000-0000-0000-000000000000|/71e846e5-8fab-5767-90c9-404a7aceb206|/71e846e5-8fab-5767-90c9-404a7aceb206|",
+        "K03 names an intentionally unique wired net. Native pins D4.1, R4.1. Preserve global net identity and no dangling terminals."
+      ],
+      [
+        "single_global_label|5016500|2108200|f07b7587-4f62-578d-9a29-d75bfad1eb71|00000000-0000-0000-0000-000000000000|/71e846e5-8fab-5767-90c9-404a7aceb206|/71e846e5-8fab-5767-90c9-404a7aceb206|",
+        "K28 names an intentionally unique wired net. Native pins D29.1, R40.1. Preserve global net identity and no dangling terminals."
+      ],
+      [
+        "single_global_label|5016500|2184400|2d16ebc6-83c3-5a5a-9377-071d4ad07e83|00000000-0000-0000-0000-000000000000|/71e846e5-8fab-5767-90c9-404a7aceb206|/71e846e5-8fab-5767-90c9-404a7aceb206|",
+        "K05 names an intentionally unique wired net. Native pins D6.1, R6.1. Preserve global net identity and no dangling terminals."
+      ],
+      [
+        "single_global_label|5016500|2260600|c2b22ba7-5d01-5cbd-96a4-b4d39fec8973|00000000-0000-0000-0000-000000000000|/71e846e5-8fab-5767-90c9-404a7aceb206|/71e846e5-8fab-5767-90c9-404a7aceb206|",
+        "K14 names an intentionally unique wired net. Native pins D15.1, R15.1. Preserve global net identity and no dangling terminals."
+      ],
+      [
+        "single_global_label|5016500|2336800|33294b7b-4fe2-5db5-b812-969e680c2c48|00000000-0000-0000-0000-000000000000|/71e846e5-8fab-5767-90c9-404a7aceb206|/71e846e5-8fab-5767-90c9-404a7aceb206|",
+        "K13 names an intentionally unique wired net. Native pins D14.1, R14.1. Preserve global net identity and no dangling terminals."
+      ],
+      [
+        "single_global_label|5016500|2794000|a7e2d699-1a0f-5b17-8968-7777215160bf|00000000-0000-0000-0000-000000000000|/71e846e5-8fab-5767-90c9-404a7aceb206|/71e846e5-8fab-5767-90c9-404a7aceb206|",
+        "K10 names an intentionally unique wired net. Native pins D11.1, R11.1. Preserve global net identity and no dangling terminals."
+      ],
+      [
+        "single_global_label|5016500|2870200|4f2fe1c9-30d7-5682-abef-7dd668571f0a|00000000-0000-0000-0000-000000000000|/71e846e5-8fab-5767-90c9-404a7aceb206|/71e846e5-8fab-5767-90c9-404a7aceb206|",
+        "K27 names an intentionally unique wired net. Native pins D28.2, R39.1. Preserve global net identity and no dangling terminals."
+      ],
+      [
+        "single_global_label|5016500|2946400|0fb895dd-0566-5724-a420-b8b4b866011a|00000000-0000-0000-0000-000000000000|/71e846e5-8fab-5767-90c9-404a7aceb206|/71e846e5-8fab-5767-90c9-404a7aceb206|",
+        "K20 names an intentionally unique wired net. Native pins D21.1, R32.1. Preserve global net identity and no dangling terminals."
+      ],
+      [
+        "single_global_label|5016500|3022600|6e9eb967-c9e8-5e6b-9621-201b9f0a69e1|00000000-0000-0000-0000-000000000000|/71e846e5-8fab-5767-90c9-404a7aceb206|/71e846e5-8fab-5767-90c9-404a7aceb206|",
+        "K39 names an intentionally unique wired net. Native pins D40.1, R51.1. Preserve global net identity and no dangling terminals."
+      ],
+      [
+        "single_global_label|5016500|3098800|6dc5833f-beda-55b8-a7d8-97a94056e13b|00000000-0000-0000-0000-000000000000|/71e846e5-8fab-5767-90c9-404a7aceb206|/71e846e5-8fab-5767-90c9-404a7aceb206|",
+        "K34 names an intentionally unique wired net. Native pins D35.1, R46.1. Preserve global net identity and no dangling terminals."
+      ],
+      [
+        "single_global_label|5016500|3175000|c625dc4e-0d56-5a6e-89c6-845a94e2b66e|00000000-0000-0000-0000-000000000000|/71e846e5-8fab-5767-90c9-404a7aceb206|/71e846e5-8fab-5767-90c9-404a7aceb206|",
+        "K30 names an intentionally unique wired net. Native pins D31.2, R42.1. Preserve global net identity and no dangling terminals."
+      ],
+      [
+        "single_global_label|5016500|3251200|d726ef8d-79fb-5723-ac72-d1e4d5e36875|00000000-0000-0000-0000-000000000000|/71e846e5-8fab-5767-90c9-404a7aceb206|/71e846e5-8fab-5767-90c9-404a7aceb206|",
+        "K31 names an intentionally unique wired net. Native pins D32.1, R43.1. Preserve global net identity and no dangling terminals."
+      ],
+      [
+        "single_global_label|5016500|3327400|a44a3725-59a0-5a5f-b26d-47045a73360d|00000000-0000-0000-0000-000000000000|/71e846e5-8fab-5767-90c9-404a7aceb206|/71e846e5-8fab-5767-90c9-404a7aceb206|",
+        "K32 names an intentionally unique wired net. Native pins D33.1, R44.1. Preserve global net identity and no dangling terminals."
+      ]
+    ],
+    "meta": {
+      "version": 0
+    }
+  }
+}

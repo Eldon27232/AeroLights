@@ -1,0 +1,11 @@
+# Local CAD caches and generated outputs
+*.kicad_prl
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*-backups/
+result/
+__pycache__/
+.venv/
+*.pyc
+*.tmp
+.env

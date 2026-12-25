@@ -1,0 +1,249 @@
+AEROLIGHTS NON-COMMERCIAL SOURCE LICENSE
+Version 1.0
+
+Copyright (c) 2026 eldon. All rights reserved.
+
+SPDX-License-Identifier: LicenseRef-AeroLights-NC-1.0
+
+This is a custom non-commercial, share-alike source-available license.
+It is not an Open Source Initiative-approved license and does not meet
+the Open Source Hardware Definition. The license text below governs;
+this introductory description does not expand the permission granted.
+
+1. SCOPE AND DEFINITIONS
+
+1.1 "Licensor" means eldon, the copyright holder of the AeroLights
+material covered by this License.
+
+1.2 "Work" means the original copyrightable material that the Licensor
+has expressly designated as being distributed under this License.
+It may include schematics, PCB layouts, Gerber and other manufacturing
+files, CAD models, design source, firmware source code, documentation,
+illustrations, and other project files. This definition does not declare
+that every such category exists in any particular release. The License
+covers only rights that the Licensor is legally entitled to grant.
+Third-party materials, including any components separately licensed
+or listed as excluded in an accompanying notice, are not relicensed.
+
+1.3 "Adaptation" means a modification, translation, port, conversion,
+or other derivative of the Work to the extent that exercising copyright
+or a similar right in the Work would require the Licensor's permission.
+"Source" means the preferred, reasonably editable form of the material
+for making changes, with the project files and associated design data
+needed to understand and modify it. "Hardware" means a physical
+implementation made by relying on the Work or an Adaptation.
+
+1.4 "Personal Non-Commercial Use" means activity carried out by an
+individual for that individual's own learning, research, experimentation,
+enjoyment, or personal use, not as part of a business, professional
+service, commercial organization, or an activity intended to obtain
+commercial advantage or direct or indirect remuneration. An activity
+does not become non-commercial merely because it is undertaken by an
+individual, nonprofit organization, club, or informal group, or because
+the payment charged does not exceed costs. Free, uncompensated
+non-commercial sharing permitted by Section 2 is also permitted.
+The ordinary operation of a general-purpose hosting platform does not,
+by itself, make an otherwise free, uncompensated share commercial,
+provided the person sharing the Work does not monetize that sharing
+or use it for commercial promotion.
+
+2. LIMITED LICENSE GRANT
+
+Subject to compliance with all the terms of this License, the Licensor
+grants you a worldwide, royalty-free, non-exclusive, non-transferable
+and non-sublicensable copyright license, for Personal Non-Commercial Use
+only, to the extent that the Licensor holds the relevant rights, to:
+
+(a) access, download, reproduce, retain, and study the Work;
+
+(b) modify the Work and create Adaptations for your own permitted use;
+
+(c) personally make Hardware for your own permitted use, in accordance
+    with applicable law and at your own risk; and
+
+(d) copy, display, and share the Work or Adaptations non-commercially,
+    including by making editable Source available to others, provided
+    that no fee or other consideration is charged for the Work or for
+    access to it and that Section 4 is satisfied.
+
+These permissions last for the term of the relevant copyright rights
+unless terminated under Section 6. Each compliant downstream recipient
+receives the benefit of the Licensor's permission directly under this
+License; you may not grant a sublicense or represent that you can
+authorize uses outside its scope. No ownership of the Work transfers
+to you. No permission to make Hardware for others or distribute
+Hardware to others is implied by the permission to share design files.
+
+3. COMMERCIAL ACTIVITIES RESERVED
+
+Except with the Licensor's prior, express written authorization, this
+License does not authorize, and you must not exercise the licensed
+rights for, any commercial activity. This includes, without limitation:
+
+(a) manufacturing, ordering or organizing the manufacture of Hardware
+    for sale, rental, supply to others, resale, commercial import or
+    export, or other commercial distribution; offering such Hardware
+    for any of these purposes; or selling, renting, or otherwise
+    commercially exploiting the Work, an Adaptation, or Hardware;
+
+(b) paid fabrication, contract manufacturing, assembly, custom-build
+    services, group purchases or group orders, crowdfunding, preorders,
+    commissions, fulfilment, or arranging any of these for others
+    where the Work is used; this prohibition includes compensation
+    described as labor charges, material costs, reimbursements,
+    shipping or handling charges, tips, donations tied to delivery,
+    or other indirect consideration, whether or not a profit is made;
+
+(c) using the Work, an Adaptation, or Hardware to advertise, promote,
+    demonstrate commercially, solicit customers, generate leads,
+    obtain sponsorship or commission, attract traffic for commercial
+    gain, or provide a gift, bonus, or incentive accompanying a
+    commercial product or service; and
+
+(d) charging for access to, copying, licensing, or distribution of
+    the Work or Adaptations, including behind a paid membership,
+    commercial bundle, or other monetized access arrangement.
+
+The purchase of ordinary off-the-shelf components, raw materials, or
+tools is not prohibited merely because those independent items are
+sold for money. However, having a third party undertake paid fabrication
+or assembly using the Work is not an authorization under this License
+for that party to reproduce or manufacture from the Work. Paid
+fabrication and assembly services involving the Work, including at-cost
+or group services, require separate written permission from the Licensor
+to the extent they rely on rights covered by this License.
+
+Commercial authorization, including permission for contract manufacture
+and group purchasing, is reserved to eldon. A separate written commercial
+agreement may grant permission on terms different from this License.
+No third party may purport to sell or grant such authorization on
+the Licensor's behalf. Contact the Licensor through the official
+AeroLights project channel to request written authorization.
+
+4. ATTRIBUTION, SHARE-ALIKE, AND DISTRIBUTION CONDITIONS
+
+If you share or publicly display the Work or any Adaptation under
+Section 2, you must:
+
+(a) clearly credit the original work as "AeroLights" by eldon, preserve
+    existing copyright, attribution, license, and applicable third-party
+    notices, and include the full text of this License with every
+    distributed copy or a clear link to it for public display;
+
+(b) identify the original source or project page where reasonably
+    available, and identify your Adaptation as modified, with a
+    reasonable description and date of the changes; do not present
+    modified material as an official or endorsed AeroLights release;
+
+(c) make your copyrightable modifications to the Work available under
+    this same License, version 1.0, when you share the Adaptation, and
+    include its corresponding reasonably editable Source. If you share
+    a derived manufacturing or other non-editable file, accompany it
+    with the corresponding modified Source or a free and reasonably
+    accessible location from which it may be obtained;
+
+(d) retain the same non-commercial and share-alike permissions for
+    recipients, without adding legal conditions or technological
+    restrictions that prevent them from exercising those permissions;
+    and
+
+(e) preserve the meaning of this License and all applicable notices.
+    Do not remove, obscure, misstate, or substitute the Licensor's
+    copyright statement or this License.
+
+You retain any copyright you lawfully hold in your own original
+contributions; Section 4 requires the stated license only for
+Adaptations when distributed. Mere aggregation with independent,
+separately licensed material does not place that unrelated material
+under this License. The terms applicable to third-party material
+must continue to be respected.
+
+5. NO WARRANTY; SAFETY; LIMITATION OF LIABILITY
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE WORK AND ALL
+ACCOMPANYING INFORMATION ARE PROVIDED "AS IS" AND "AS AVAILABLE",
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, EXPRESS, IMPLIED, OR
+STATUTORY, INCLUDING WARRANTIES OF ACCURACY, COMPLETENESS,
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, AND
+NON-INFRINGEMENT. THE LICENSOR IS NOT OBLIGED TO PROVIDE MAINTENANCE,
+SUPPORT, UPDATES, OR CORRECTIONS.
+
+Hardware design files, numerical simulations, and digital design
+checks are not a safety certification, a regulatory approval, a
+manufacturing release, or a guarantee of physical performance.
+You are solely responsible for assessing the suitability of the
+design, exercising competent engineering judgment, carrying out
+appropriate inspections and testing, and complying with applicable
+laws and safety standards before manufacturing or using Hardware.
+In particular, lithium-ion and lithium-polymer batteries, charging
+circuits, short circuits, soldering, heat, adhesive and sealing
+processes, and moisture exposure can create hazards. No water- or
+dust-resistance rating is granted by this License.
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE LICENSOR SHALL
+NOT BE LIABLE FOR CLAIMS, INJURY, DEATH, FIRE, PROPERTY DAMAGE, LOSS
+OF DATA OR PROFIT, BUSINESS INTERRUPTION, OR DIRECT, INDIRECT,
+INCIDENTAL, SPECIAL, CONSEQUENTIAL, EXEMPLARY, OR OTHER DAMAGES
+ARISING OUT OF OR IN CONNECTION WITH THE WORK, AN ADAPTATION, THIS
+LICENSE, OR THE MANUFACTURE OR USE OF HARDWARE, WHETHER IN CONTRACT,
+TORT, OR OTHERWISE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+Nothing in this License excludes or limits liability, duties, rights,
+or remedies that cannot lawfully be excluded or limited.
+
+6. TERMINATION
+
+Your permission under this License terminates automatically if you
+violate any of its terms. Upon termination, you must cease exercising
+the permissions granted under this License and delete or destroy copies
+of the Work and Adaptations that you retain solely under this License,
+except to the extent retention is required by law. You do not acquire
+any new right to produce or distribute Hardware after termination.
+Your continued personal possession and permitted personal use of
+Hardware lawfully made for yourself before termination are not
+affected solely by termination, subject to applicable law; no right
+to commercialize such Hardware is created.
+
+Termination does not terminate the permissions of other recipients
+who independently received and continue to comply with this License.
+Sections 3, 5, 6, 7, and 8 continue to apply to the extent relevant
+after termination. Any reinstatement requires the Licensor's written
+authorization.
+
+7. RESERVED RIGHTS; TRADEMARKS; THIRD-PARTY RIGHTS
+
+This License is a limited copyright permission. It grants no patent,
+utility model, mask work, registered or unregistered industrial
+design, trademark, trade dress, personality, or other intellectual
+property rights. All rights not expressly granted are reserved.
+
+The AeroLights name and brand identifiers may be used only as
+reasonably necessary to give the required attribution or truthfully
+identify the original project; this License does not authorize use
+of them as a source identifier for your own product or service or
+suggest sponsorship, approval, affiliation, or endorsement. A
+reference to a third-party manufacturer, model, product name, or
+brand does not grant a license to that mark or establish affiliation.
+Separate third-party licenses, permissions, and notices apply to
+third-party material. The Licensor does not purport to sublicense
+third-party material.
+
+This License does not prohibit independent development of a similar
+functional product without copying protected expression from the
+Work. It imposes no copyright condition on ideas, principles,
+functional methods, facts, public-domain material, or conduct for
+which permission is not required by applicable law. Applicable
+copyright exceptions, limitations, and other lawful independent
+rights remain unaffected.
+
+8. GENERAL
+
+This License is the complete statement of the limited permission
+granted here, unless a separate written agreement expressly grants
+different rights. If a provision is held invalid or unenforceable,
+the remaining provisions continue to apply to the extent permitted
+by law. No failure to enforce a term constitutes a waiver of that
+term. Nothing in this License limits rights that cannot be waived
+under applicable law.
+
+END OF AEROLIGHTS NON-COMMERCIAL SOURCE LICENSE, VERSION 1.0

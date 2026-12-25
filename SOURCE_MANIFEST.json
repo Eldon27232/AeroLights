@@ -1,0 +1,358 @@
+{
+  "project": "AeroLights D5",
+  "revision": "R93AF",
+  "publication_scope": "partial non-commercial source-available snapshot",
+  "original_full_engineering_archive_sha256": "9cdbcc5b7c4727ed763b6ebafce694b622846ef3ab15d2f2ef466a7f170aaf6d",
+  "withheld_exact_core_pcb_sha256": "d9da91620c486eb2d986621830e7b428e7670638bd5a0b674bc0e58bf5f75343",
+  "frame_wkt_count": 30,
+  "frame_recipe_original_frame_boolean_sequence_unmodified": true,
+  "frame_isolated_recipe_static_inputs_verified": true,
+  "frame_isolated_recipe_fresh_cold_run": false,
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 101,
+      "sha256": "8d05fa9144f53ebda7f8386eb644df81a6bb4796fb41b26bac3b2570d2df2e95"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 152,
+      "sha256": "4c28c3f4dae2b23de887768eba3e66b19be13d69a789a20e458a0fd163f325c6"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 12784,
+      "sha256": "b2b469ff627ed0cbb3de98900c47d2c71f52d1f5239c6b7ea9a510a247b400ba"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3943,
+      "sha256": "78593f1aeff8717677af64dd643b6b13b1c0c8cba678d28ecc739e59bdf1e189"
+    },
+    {
+      "path": "RELEASE_GATE.md",
+      "bytes": 2732,
+      "sha256": "1ade018eff75d6114bee28a4868f3ed69d2c74b3d3ab31a1519194f5b542577c"
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.md",
+      "bytes": 7073,
+      "sha256": "1f65bc6d6aac15d2dd70b6926a53260b2d3734ec58d0ae4c4691e8d9eee5cc45"
+    },
+    {
+      "path": "hardware/core/AeroLights.kicad_dru",
+      "bytes": 824,
+      "sha256": "776975b4ef5250272bf3752674979dbdd944751384f68ad2ae5381334a9faa44"
+    },
+    {
+      "path": "hardware/core/AeroLights.kicad_pro",
+      "bytes": 23720,
+      "sha256": "79f7007d1f939cfea6aaea0483d012d52aabb02b5b91e759cc33a352334f4868"
+    },
+    {
+      "path": "hardware/core/AeroLights.kicad_sch",
+      "bytes": 335745,
+      "sha256": "e37fcd2b032be5376e44081f5995a13b1d2c335894d8528a414a68621255da06"
+    },
+    {
+      "path": "hardware/core/D5_LED_16_added.kicad_sch",
+      "bytes": 81905,
+      "sha256": "50d2ab8be85a188745c4ff11f80cfea3aa494aea1846a079d86313804c24c0a0"
+    },
+    {
+      "path": "hardware/core/D5_LED_595.kicad_sch",
+      "bytes": 60311,
+      "sha256": "04a2f07237126314aaad0c1a9aaf56cd4e6eda07747ebb4f7440ac083f04a0e6"
+    },
+    {
+      "path": "hardware/core/D5_Power.kicad_sch",
+      "bytes": 116491,
+      "sha256": "8480763ccacbdde4942d0ddc14123ee6302696ef4c7f21950f7fcf912a43fe35"
+    },
+    {
+      "path": "hardware/core/NFC.kicad_sch",
+      "bytes": 15633,
+      "sha256": "748771717b0fc1200c2af2cf6255a044bf7bc2c199fb5c145527c531e62adfcd"
+    },
+    {
+      "path": "hardware/manufacturing/core/BOM.csv",
+      "bytes": 7795,
+      "sha256": "5d8ff674871506011f5241fd0b33be786e2f1be1e1c0bd6fb501eed22613d0b8"
+    },
+    {
+      "path": "hardware/manufacturing/core/CPL.csv",
+      "bytes": 28249,
+      "sha256": "c2295d92c671b5bff5f10e7b3511f6f0e9cb96b679d7aa52fcaf5f6137e32d3d"
+    },
+    {
+      "path": "hardware/manufacturing/core/R93AF_BOM_COMPLETE_CONDITIONAL.csv",
+      "bytes": 6488,
+      "sha256": "e9a2266ca67415ffd29b7c748c37b002baffc07cf5f075d585c3e939ca59f4bf"
+    },
+    {
+      "path": "hardware/manufacturing/core/R93AF_BOM_CUSTOMER_BATTERY_ONLY_CONDITIONAL.csv",
+      "bytes": 285,
+      "sha256": "c3029d33ba894e3bf50faeefff9993a5339d7b6a1c88378a42a694874844e475"
+    },
+    {
+      "path": "hardware/manufacturing/core/R93AF_BOM_MIXED_ANCHOR_ONLY_CONDITIONAL.csv",
+      "bytes": 470,
+      "sha256": "053bb4ab97f5f21354318b89500e508a411c8725241b8cda59f914d4c3d0898f"
+    },
+    {
+      "path": "hardware/manufacturing/core/R93AF_BOM_SMT_ONLY_CONDITIONAL.csv",
+      "bytes": 5941,
+      "sha256": "dc535912b09679dde331aaecda851b98637ab7be2a9e07810b069ac4b8a9ecdb"
+    },
+    {
+      "path": "hardware/manufacturing/core/R93AF_CPL_COMPLETE_CONDITIONAL.csv",
+      "bytes": 28249,
+      "sha256": "c2295d92c671b5bff5f10e7b3511f6f0e9cb96b679d7aa52fcaf5f6137e32d3d"
+    },
+    {
+      "path": "hardware/manufacturing/core/R93AF_CPL_CUSTOMER_BATTERY_ONLY_CONDITIONAL.csv",
+      "bytes": 250,
+      "sha256": "8c3d262d79125c06e99adfb7e7132fae8f5e059630766949bb75a8790eb4f9e9"
+    },
+    {
+      "path": "hardware/manufacturing/core/R93AF_CPL_MIXED_ANCHOR_ONLY_CONDITIONAL.csv",
+      "bytes": 473,
+      "sha256": "297d33e080ae7253112fe23a80cb97d181978e7be531e80f01548b6e41563d8a"
+    },
+    {
+      "path": "hardware/manufacturing/core/R93AF_CPL_SMT_ONLY_CONDITIONAL.csv",
+      "bytes": 27742,
+      "sha256": "cdaf495857620442b46d38864b6903aacfae16639bcdb2daa0889012bcea3259"
+    },
+    {
+      "path": "hardware/mechanical/exports/Frame.step",
+      "bytes": 27744218,
+      "sha256": "8816317e3bba9a383dca43ab5c36ca0c213542a07b284511cb9965b050b85166"
+    },
+    {
+      "path": "hardware/mechanical/exports/Frame.stl",
+      "bytes": 1166584,
+      "sha256": "20c960d0558a571c0d2785b78b2dee211eb0c3916825f69296be1a8636692ff9"
+    },
+    {
+      "path": "hardware/mechanical/exports/parts/Skin_B_R90A1_FULL_R3_sameXY_0p80.step",
+      "bytes": 196627,
+      "sha256": "c17c0ccefabd42f354e26cf44034f5a1a2cf44b80efe02ed6f0c5c1e8803ad5a"
+    },
+    {
+      "path": "hardware/mechanical/exports/parts/Skin_F_R90A1_FULL_R3_sameXY_0p80.step",
+      "bytes": 196379,
+      "sha256": "96fddd95e2b9776dad41caf1d0a898dcd8b8cd33858fdd1a3179f638d8e9c0bc"
+    },
+    {
+      "path": "hardware/mechanical/frame_source/README.md",
+      "bytes": 1074,
+      "sha256": "1106cc7eb0c8e1faeb4ad334f26511489d6c5a65ee7d9daf0d5de18738ea1ab9"
+    },
+    {
+      "path": "hardware/mechanical/frame_source/kernel.py",
+      "bytes": 4354,
+      "sha256": "1898ff1c3ac3643883b0697127631942c19f82d34091d67ce77588e6c9a1d93a"
+    },
+    {
+      "path": "hardware/mechanical/frame_source/manifest.json",
+      "bytes": 4118,
+      "sha256": "75b8ad472241f38117593ffd418ff2158513a52daf20f933743e8db5f62f2ab8"
+    },
+    {
+      "path": "hardware/mechanical/frame_source/rebuild_frame.py",
+      "bytes": 4619,
+      "sha256": "42e12ef6f7a937527c298e129395632b3e46917d781e86d92420da98f2638f97"
+    },
+    {
+      "path": "hardware/mechanical/frame_source/requirements.txt",
+      "bytes": 133,
+      "sha256": "71ce95a4576ce6f2a51ca60f7ca8ac6b61dba48d81b80b3b7217ee0094bb48b4"
+    },
+    {
+      "path": "hardware/mechanical/frame_source/source/R90J_real_frame_base_00_0.wkt",
+      "bytes": 60252,
+      "sha256": "6bef9c4d5414f235550f3a2c5910f5b3d3d9ebb28b8f84ba757abc2d5c635024"
+    },
+    {
+      "path": "hardware/mechanical/frame_source/source/R90J_real_frame_base_00_1.wkt",
+      "bytes": 60252,
+      "sha256": "1f9c75263155c4ac392ba3f22529c56b982b473bb6752516b423c165f0d7d1c3"
+    },
+    {
+      "path": "hardware/mechanical/frame_source/source/R90J_real_frame_base_01_0.wkt",
+      "bytes": 75747,
+      "sha256": "586e6c025a5d21ac7b09ffa6bb906a3f203b7cc2d2d7339b10343654c7a372e0"
+    },
+    {
+      "path": "hardware/mechanical/frame_source/source/R90J_real_frame_base_01_1.wkt",
+      "bytes": 75883,
+      "sha256": "b7beea82aec86ce7e76d1453b7f4a6be4bc52b1bb9e307c4c61c85e242221e46"
+    },
+    {
+      "path": "hardware/mechanical/frame_source/source/R90J_real_frame_base_02_0.wkt",
+      "bytes": 48691,
+      "sha256": "dfb1914e6a5c039f971970e0332c73de29e006059f0b2cde194ae53d21266cf8"
+    },
+    {
+      "path": "hardware/mechanical/frame_source/source/R90J_real_frame_base_03_0.wkt",
+      "bytes": 58312,
+      "sha256": "fb906015bde629b739be889aff17644e0f4fc28b8e50ed6500a294ee7fac84f2"
+    },
+    {
+      "path": "hardware/mechanical/frame_source/source/R90J_real_frame_base_04_0.wkt",
+      "bytes": 60815,
+      "sha256": "fa58b35dfac825db251668de65346b00bdcd2f9819e8248d36225c90eb95b877"
+    },
+    {
+      "path": "hardware/mechanical/frame_source/source/R90J_real_frame_base_05_0.wkt",
+      "bytes": 70557,
+      "sha256": "4a9dbd7dabf74f4dd1503d1f569424533378475fd1effbe1ff1b2d152caec9f3"
+    },
+    {
+      "path": "hardware/mechanical/frame_source/source/R90J_real_frame_base_06_0.wkt",
+      "bytes": 75271,
+      "sha256": "356e55a779e28f5b0254c1bb498fc05213e30cc28071f72e2d230909f6f25e2c"
+    },
+    {
+      "path": "hardware/mechanical/frame_source/source/R90J_real_frame_base_07_0.wkt",
+      "bytes": 79876,
+      "sha256": "fe2a3ea830e14772c396f9b21e2d7aa6743097586f083044587d4223d93b4bfc"
+    },
+    {
+      "path": "hardware/mechanical/frame_source/source/R90J_real_frame_base_08_0.wkt",
+      "bytes": 55799,
+      "sha256": "2603f8c48472c59098aedb5b40006002c97d6996253e082a4ff650286203607b"
+    },
+    {
+      "path": "hardware/mechanical/frame_source/source/R90J_real_frame_base_08_1.wkt",
+      "bytes": 55799,
+      "sha256": "292025e3f73195057693c1070ec9b301536aa2e3d200f922539ce08e03116e0d"
+    },
+    {
+      "path": "hardware/mechanical/frame_source/source/R92A_same_original_frame_new_1p0_stop_rooted_candidates.wkt",
+      "bytes": 91474,
+      "sha256": "0253265598421be3f66f0df96f77ae29a562e8898c8ea403e7d97a860a118f92"
+    },
+    {
+      "path": "hardware/mechanical/frame_source/source/R92T2_existing_six_shoulder_full_root_raise_0p8725.wkt",
+      "bytes": 3689,
+      "sha256": "01fc8e15d49833a79f53006fe167764170defe0b4adb872d658fa014b640998e"
+    },
+    {
+      "path": "hardware/mechanical/frame_source/source/R92T2_remove_actual_remaining_narrow_high_caps_above_root.wkt",
+      "bytes": 15346,
+      "sha256": "d09fffb18bba9a3753f9039d5d2f595b9588c16fce0260af8ad99709ba51e9a8"
+    },
+    {
+      "path": "hardware/mechanical/frame_source/source/R92T3_close_true_0p45_internal_shoulder_web_at_right_lower.wkt",
+      "bytes": 70,
+      "sha256": "00ded5cb69c704cc54f2326073b2b2baace085ebbfea0b96320fbb3548f61d50"
+    },
+    {
+      "path": "hardware/mechanical/frame_source/source/R92T_remove_7_true_0p5_free_old_tips_keep_all_roots.wkt",
+      "bytes": 22352,
+      "sha256": "4211a7bdac946cf49dd2de67c1f32f1e7a991b32a4951c2a97b72bd60551fe71"
+    },
+    {
+      "path": "hardware/mechanical/frame_source/source/R92T_same_0p90_wall_0p90_height_USB_dam.wkt",
+      "bytes": 7414,
+      "sha256": "2b7d17371dcf1d3184b10dc6f5daaf252732ce6cc7a42302d1f5edeec087213d"
+    },
+    {
+      "path": "hardware/mechanical/frame_source/source/R92T_same_ALPS_0p82_outer_flanks.wkt",
+      "bytes": 291,
+      "sha256": "8f454b38a3500e14eddef65a29d6339bdbaadb677d59925c26d2648861272525"
+    },
+    {
+      "path": "hardware/mechanical/frame_source/source/R92T_same_continuous_opaque_wet_resin_new_short_top_perimeter.wkt",
+      "bytes": 1894,
+      "sha256": "bf1cd3f4120ad79f7f61c8ac2d8c91f4e70ec4a750daed53003814d2601c06e6"
+    },
+    {
+      "path": "hardware/mechanical/frame_source/source/R92T_same_four_actual_retention_keys_clipped_only_replaced_top_resin.wkt",
+      "bytes": 786,
+      "sha256": "261487ea8f0251c62d9495fee86fe357d68ffa0d49d9953306313366f1ccf717"
+    },
+    {
+      "path": "hardware/mechanical/frame_source/source/R93_ALPS_actual_same_frame_two_0p82_lower_rooted_flanks.wkt",
+      "bytes": 271,
+      "sha256": "05241db909bdb61fd91047fbe3d5eddb46b9f82c39e71ba14f7c0660859ec221"
+    },
+    {
+      "path": "hardware/mechanical/frame_source/source/R93_ALPS_actual_static_wall_local_cut.wkt",
+      "bytes": 135,
+      "sha256": "741019116d057e5691c3af61265d088a0a225f879777df5905d6825b4b76a6f9"
+    },
+    {
+      "path": "hardware/mechanical/frame_source/source/R93_ALPS_actual_static_wet_through_key_wall_Y61p00.wkt",
+      "bytes": 235,
+      "sha256": "66cffb9e0dbc9b95f87023d5f142bfbc8f74415def4af761efc9a24e51d58228"
+    },
+    {
+      "path": "hardware/mechanical/frame_source/source/Stock_ALPS_actual_actuation_throat.wkt",
+      "bytes": 135,
+      "sha256": "5658e80feb8c599fb5bac8fffcae6869f4ed64cab8675ebc40092d6c9bd2918e"
+    },
+    {
+      "path": "hardware/mechanical/frame_source/source/core_true_actual_relief.wkt",
+      "bytes": 151974,
+      "sha256": "203aede662db4e635e8790895490e49d42364f225770dc28bae08fd4df1f137d"
+    },
+    {
+      "path": "hardware/mechanical/frame_source/source/extra_0_root.wkt",
+      "bytes": 4891,
+      "sha256": "721bfa463f4eb6fb8bcc29f04413210e115bcc80c7a4ff64009c66ee8b47ed8d"
+    },
+    {
+      "path": "hardware/mechanical/frame_source/source/extra_0_tip.wkt",
+      "bytes": 7386,
+      "sha256": "0c608e8b3e39fe478cdcbc17a9b9a0ddc6c8f20b1b98fc309001225fbe0aad3b"
+    },
+    {
+      "path": "hardware/mechanical/frame_source/source/extra_1_root.wkt",
+      "bytes": 4930,
+      "sha256": "eb5401f59f34316ace635215b02d510d0a5e59c575b3850bb4a2bf7d46d83810"
+    },
+    {
+      "path": "hardware/mechanical/frame_source/source/extra_1_tip.wkt",
+      "bytes": 7315,
+      "sha256": "d92f29c4b489d33e2a5d7aba917e7159562e31b054a0541f9a47ee7b457085a8"
+    },
+    {
+      "path": "hardware/optics/OpticalMap.csv",
+      "bytes": 16685,
+      "sha256": "786a45f992a6ccb7472c904b2b51024a99bcf54977f24add153e7d0271b50a20"
+    },
+    {
+      "path": "verification/DRC_R93AF.json",
+      "bytes": 384,
+      "sha256": "afa7f768e1da8e998b62c4eb0d21974abb0a0f59448688e7ab9940996065f3d6"
+    },
+    {
+      "path": "verification/DRC_R93AF_all_severity.json",
+      "bytes": 11095,
+      "sha256": "1c6b5b5cd5dee8bfeb36f86737109dc2a9edc908bf19efdc5f06e0a9f669f73d"
+    },
+    {
+      "path": "verification/ERC_R93AF.json",
+      "bytes": 1308,
+      "sha256": "5f2cacbe9984041c79d5c02f24b0844fb92a2bf313bc49adf2da355806b992da"
+    },
+    {
+      "path": "verification/ERC_R93AF_all_severity.json",
+      "bytes": 43073,
+      "sha256": "90d511ec608f2ec64b1d6c5de94ce9c2f352efdbd63dc45fa4dff027849a0fcf"
+    },
+    {
+      "path": "verification/R93AF_64_actual_native_mapping_with_any_zero_jumper_receipt.json",
+      "bytes": 1241,
+      "sha256": "4258c42b4c5fcb5815e7894682b223ad80ad0b69babb892d9cd5f44e2bfa6a2e"
+    },
+    {
+      "path": "verification/R93AF_actual_hardware_charge_sleep_bounds.json",
+      "bytes": 3373,
+      "sha256": "1b7a4e8b469a3890f0923837f5a5d28cfe41a45cf97444ca369ca4b98029b681"
+    }
+  ]
+}

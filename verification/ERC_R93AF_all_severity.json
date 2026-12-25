@@ -1,0 +1,891 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-25T05:41:16",
+    "ignored_checks": [],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.9",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/71e846e5-8fab-5767-90c9-404a7aceb206",
+            "violations": [
+                {
+                    "comment": "K19 names an intentionally unique wired net. Native pins D20.1, R31.1. Preserve global net identity and no dangling terminals.",
+                    "description": "Global label only appears once in the schematic",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "Global Label 'K19'",
+                            "pos": {
+                                "x": 125.73,
+                                "y": 180.34
+                            },
+                            "uuid": "07ccd7f8-5296-52d8-b5ea-1faf10846280"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                },
+                {
+                    "comment": "K44 names an intentionally unique wired net. Native pins D45.1, R56.1. Preserve global net identity and no dangling terminals.",
+                    "description": "Global label only appears once in the schematic",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "Global Label 'K44'",
+                            "pos": {
+                                "x": 125.73,
+                                "y": 187.96
+                            },
+                            "uuid": "a292c18a-04da-5ef6-ae9f-091d6bdb4ea9"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                },
+                {
+                    "comment": "K42 names an intentionally unique wired net. Native pins D43.1, R54.1. Preserve global net identity and no dangling terminals.",
+                    "description": "Global label only appears once in the schematic",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "Global Label 'K42'",
+                            "pos": {
+                                "x": 125.73,
+                                "y": 195.58
+                            },
+                            "uuid": "fb58fe27-057f-514a-b519-4e9ae6c54314"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                },
+                {
+                    "comment": "K15 names an intentionally unique wired net. Native pins D16.1, R16.1. Preserve global net identity and no dangling terminals.",
+                    "description": "Global label only appears once in the schematic",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "Global Label 'K15'",
+                            "pos": {
+                                "x": 125.73,
+                                "y": 203.2
+                            },
+                            "uuid": "f2c32b36-2df2-56a9-9671-5220194e54d2"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                },
+                {
+                    "comment": "K40 names an intentionally unique wired net. Native pins D41.1, R52.1. Preserve global net identity and no dangling terminals.",
+                    "description": "Global label only appears once in the schematic",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "Global Label 'K40'",
+                            "pos": {
+                                "x": 125.73,
+                                "y": 210.82
+                            },
+                            "uuid": "7574037d-6898-53f7-aaba-639e09249c00"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                },
+                {
+                    "comment": "K06 names an intentionally unique wired net. Native pins D7.1, R7.1. Preserve global net identity and no dangling terminals.",
+                    "description": "Global label only appears once in the schematic",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "Global Label 'K06'",
+                            "pos": {
+                                "x": 125.73,
+                                "y": 218.44
+                            },
+                            "uuid": "606b5eab-32d5-5d72-a193-746204fd2484"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                },
+                {
+                    "comment": "K07 names an intentionally unique wired net. Native pins D8.1, R8.1. Preserve global net identity and no dangling terminals.",
+                    "description": "Global label only appears once in the schematic",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "Global Label 'K07'",
+                            "pos": {
+                                "x": 125.73,
+                                "y": 226.06
+                            },
+                            "uuid": "acf40d5d-56af-5b86-a65e-703ffa7f73ea"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                },
+                {
+                    "comment": "K11 names an intentionally unique wired net. Native pins D12.1, R12.1. Preserve global net identity and no dangling terminals.",
+                    "description": "Global label only appears once in the schematic",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "Global Label 'K11'",
+                            "pos": {
+                                "x": 125.73,
+                                "y": 233.68
+                            },
+                            "uuid": "efc9848b-eef0-5c6d-bfa6-9a3e76fbb341"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                },
+                {
+                    "comment": "K12 names an intentionally unique wired net. Native pins D13.1, R13.1. Preserve global net identity and no dangling terminals.",
+                    "description": "Global label only appears once in the schematic",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "Global Label 'K12'",
+                            "pos": {
+                                "x": 125.73,
+                                "y": 279.4
+                            },
+                            "uuid": "2c2ee1ac-d6e0-524c-aa1f-d4431025c2f7"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                },
+                {
+                    "comment": "K45 names an intentionally unique wired net. Native pins D46.1, R57.1. Preserve global net identity and no dangling terminals.",
+                    "description": "Global label only appears once in the schematic",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "Global Label 'K45'",
+                            "pos": {
+                                "x": 125.73,
+                                "y": 287.02
+                            },
+                            "uuid": "91c8878b-bcad-5d62-bab7-4448dbac2443"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                },
+                {
+                    "comment": "K25 names an intentionally unique wired net. Native pins D26.1, R37.1. Preserve global net identity and no dangling terminals.",
+                    "description": "Global label only appears once in the schematic",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "Global Label 'K25'",
+                            "pos": {
+                                "x": 125.73,
+                                "y": 294.64
+                            },
+                            "uuid": "a1a1f744-2f23-5e97-9dee-7c777b1f874e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                },
+                {
+                    "comment": "K26 names an intentionally unique wired net. Native pins D27.1, R38.1. Preserve global net identity and no dangling terminals.",
+                    "description": "Global label only appears once in the schematic",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "Global Label 'K26'",
+                            "pos": {
+                                "x": 125.73,
+                                "y": 302.26
+                            },
+                            "uuid": "8e1ff584-c11a-54b5-8606-3442d242c966"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                },
+                {
+                    "comment": "K33 names an intentionally unique wired net. Native pins D34.1, R45.1. Preserve global net identity and no dangling terminals.",
+                    "description": "Global label only appears once in the schematic",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "Global Label 'K33'",
+                            "pos": {
+                                "x": 125.73,
+                                "y": 309.88
+                            },
+                            "uuid": "5bd8288a-a423-57bc-a640-79734f963e61"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                },
+                {
+                    "comment": "K36 names an intentionally unique wired net. Native pins D37.1, R48.1. Preserve global net identity and no dangling terminals.",
+                    "description": "Global label only appears once in the schematic",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "Global Label 'K36'",
+                            "pos": {
+                                "x": 125.73,
+                                "y": 317.5
+                            },
+                            "uuid": "bda5826d-381a-561a-b48e-1ffe93e72324"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                },
+                {
+                    "comment": "K38 names an intentionally unique wired net. Native pins D39.1, R50.1. Preserve global net identity and no dangling terminals.",
+                    "description": "Global label only appears once in the schematic",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "Global Label 'K38'",
+                            "pos": {
+                                "x": 125.73,
+                                "y": 325.12
+                            },
+                            "uuid": "a590a315-4869-5bf3-9ef3-6cb5fe2609d8"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                },
+                {
+                    "comment": "K37 names an intentionally unique wired net. Native pins D38.1, R49.1. Preserve global net identity and no dangling terminals.",
+                    "description": "Global label only appears once in the schematic",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "Global Label 'K37'",
+                            "pos": {
+                                "x": 125.73,
+                                "y": 332.74
+                            },
+                            "uuid": "103b4d09-eea1-5983-892f-edf1b7017e1d"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                },
+                {
+                    "comment": "RF_T names an intentionally unique wired net. Native pins C16.2, L3.1, L4.1. Preserve global net identity and no dangling terminals.",
+                    "description": "Global label only appears once in the schematic",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "Global Label 'RF_T'",
+                            "pos": {
+                                "x": 290.83,
+                                "y": 132.08
+                            },
+                            "uuid": "db66743a-69ca-5541-b9fc-74da62bd0d73"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                },
+                {
+                    "comment": "K04 names an intentionally unique wired net. Native pins D5.1, R5.1. Preserve global net identity and no dangling terminals.",
+                    "description": "Global label only appears once in the schematic",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "Global Label 'K04'",
+                            "pos": {
+                                "x": 313.69,
+                                "y": 180.34
+                            },
+                            "uuid": "9315228a-e1de-52e5-abd8-2a4b7aa1733d"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                },
+                {
+                    "comment": "K29 names an intentionally unique wired net. Native pins D30.1, R41.1. Preserve global net identity and no dangling terminals.",
+                    "description": "Global label only appears once in the schematic",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "Global Label 'K29'",
+                            "pos": {
+                                "x": 313.69,
+                                "y": 187.96
+                            },
+                            "uuid": "ac9a6846-75ef-50e6-8406-20aaf23c1d3f"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                },
+                {
+                    "comment": "K16 names an intentionally unique wired net. Native pins D17.1, R17.1. Preserve global net identity and no dangling terminals.",
+                    "description": "Global label only appears once in the schematic",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "Global Label 'K16'",
+                            "pos": {
+                                "x": 313.69,
+                                "y": 195.58
+                            },
+                            "uuid": "ba0586d1-fad8-5c60-82bd-658c289b11cf"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                },
+                {
+                    "comment": "K47 names an intentionally unique wired net. Native pins D48.1, R59.1. Preserve global net identity and no dangling terminals.",
+                    "description": "Global label only appears once in the schematic",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "Global Label 'K47'",
+                            "pos": {
+                                "x": 313.69,
+                                "y": 203.2
+                            },
+                            "uuid": "2bebeb86-e926-54d0-bfad-20789bea610c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                },
+                {
+                    "comment": "K18 names an intentionally unique wired net. Native pins D19.1, R30.1. Preserve global net identity and no dangling terminals.",
+                    "description": "Global label only appears once in the schematic",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "Global Label 'K18'",
+                            "pos": {
+                                "x": 313.69,
+                                "y": 210.82
+                            },
+                            "uuid": "7dce6317-bf7a-51c5-bc8b-3803b3479300"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                },
+                {
+                    "comment": "K21 names an intentionally unique wired net. Native pins D22.1, R33.1. Preserve global net identity and no dangling terminals.",
+                    "description": "Global label only appears once in the schematic",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "Global Label 'K21'",
+                            "pos": {
+                                "x": 313.69,
+                                "y": 218.44
+                            },
+                            "uuid": "4c875c58-999b-5783-b84e-7cc399039c8f"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                },
+                {
+                    "comment": "K46 names an intentionally unique wired net. Native pins D47.1, R58.1. Preserve global net identity and no dangling terminals.",
+                    "description": "Global label only appears once in the schematic",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "Global Label 'K46'",
+                            "pos": {
+                                "x": 313.69,
+                                "y": 226.06
+                            },
+                            "uuid": "8bd321a5-276e-5ad8-abe7-b24a92a67170"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                },
+                {
+                    "comment": "K23 names an intentionally unique wired net. Native pins D24.1, R35.1. Preserve global net identity and no dangling terminals.",
+                    "description": "Global label only appears once in the schematic",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "Global Label 'K23'",
+                            "pos": {
+                                "x": 313.69,
+                                "y": 233.68
+                            },
+                            "uuid": "e3c0e657-1c27-5666-a742-f4eb10b634f6"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                },
+                {
+                    "comment": "K35 names an intentionally unique wired net. Native pins D36.1, R47.1. Preserve global net identity and no dangling terminals.",
+                    "description": "Global label only appears once in the schematic",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "Global Label 'K35'",
+                            "pos": {
+                                "x": 313.69,
+                                "y": 279.4
+                            },
+                            "uuid": "69ec0439-d3c5-5059-8b4c-c89e54d30520"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                },
+                {
+                    "comment": "K43 names an intentionally unique wired net. Native pins D44.1, R55.1. Preserve global net identity and no dangling terminals.",
+                    "description": "Global label only appears once in the schematic",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "Global Label 'K43'",
+                            "pos": {
+                                "x": 313.69,
+                                "y": 287.02
+                            },
+                            "uuid": "08b04bb2-6a43-54ec-9ee6-047a1ff760e5"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                },
+                {
+                    "comment": "K09 names an intentionally unique wired net. Native pins D10.1, R10.1. Preserve global net identity and no dangling terminals.",
+                    "description": "Global label only appears once in the schematic",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "Global Label 'K09'",
+                            "pos": {
+                                "x": 313.69,
+                                "y": 294.64
+                            },
+                            "uuid": "a9d48e84-13c0-5cad-a3c5-26b6205d47f2"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                },
+                {
+                    "comment": "K41 names an intentionally unique wired net. Native pins D42.1, R53.1. Preserve global net identity and no dangling terminals.",
+                    "description": "Global label only appears once in the schematic",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "Global Label 'K41'",
+                            "pos": {
+                                "x": 313.69,
+                                "y": 302.26
+                            },
+                            "uuid": "75802502-832e-5b33-9d0c-5a580c4faa3c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                },
+                {
+                    "comment": "K17 names an intentionally unique wired net. Native pins D18.1, R18.1. Preserve global net identity and no dangling terminals.",
+                    "description": "Global label only appears once in the schematic",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "Global Label 'K17'",
+                            "pos": {
+                                "x": 313.69,
+                                "y": 309.88
+                            },
+                            "uuid": "2a3c3eae-7a83-567b-bf3b-1afb03b26628"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                },
+                {
+                    "comment": "K22 names an intentionally unique wired net. Native pins D23.1, R34.1. Preserve global net identity and no dangling terminals.",
+                    "description": "Global label only appears once in the schematic",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "Global Label 'K22'",
+                            "pos": {
+                                "x": 313.69,
+                                "y": 317.5
+                            },
+                            "uuid": "0628c021-d487-59fa-9219-1beef8296483"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                },
+                {
+                    "comment": "K24 names an intentionally unique wired net. Native pins D25.1, R36.1. Preserve global net identity and no dangling terminals.",
+                    "description": "Global label only appears once in the schematic",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "Global Label 'K24'",
+                            "pos": {
+                                "x": 313.69,
+                                "y": 325.12
+                            },
+                            "uuid": "7722f198-d8ff-5ea6-be20-6b5281a7ad85"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                },
+                {
+                    "comment": "K02 names an intentionally unique wired net. Native pins D3.1, R3.1. Preserve global net identity and no dangling terminals.",
+                    "description": "Global label only appears once in the schematic",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "Global Label 'K02'",
+                            "pos": {
+                                "x": 313.69,
+                                "y": 332.74
+                            },
+                            "uuid": "3124051f-8181-56c8-b43c-8ccbbb01284f"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                },
+                {
+                    "comment": "ANT names an intentionally unique wired net. Native pins ANT1.1, L4.2. Preserve global net identity and no dangling terminals.",
+                    "description": "Global label only appears once in the schematic",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "Global Label 'ANT'",
+                            "pos": {
+                                "x": 336.55,
+                                "y": 130.81
+                            },
+                            "uuid": "3920b0d6-553d-59f4-b033-0f44701f2b2b"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                },
+                {
+                    "comment": "K08 names an intentionally unique wired net. Native pins D9.1, R9.1. Preserve global net identity and no dangling terminals.",
+                    "description": "Global label only appears once in the schematic",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "Global Label 'K08'",
+                            "pos": {
+                                "x": 501.65,
+                                "y": 180.34
+                            },
+                            "uuid": "43d00f2e-a5ad-58bb-861b-b6b28a5443c5"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                },
+                {
+                    "comment": "K00 names an intentionally unique wired net. Native pins D1.2, R1.1. Preserve global net identity and no dangling terminals.",
+                    "description": "Global label only appears once in the schematic",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "Global Label 'K00'",
+                            "pos": {
+                                "x": 501.65,
+                                "y": 187.96
+                            },
+                            "uuid": "136a7727-3ccc-58d6-bba7-0ae28e88682f"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                },
+                {
+                    "comment": "K01 names an intentionally unique wired net. Native pins D2.1, R2.1. Preserve global net identity and no dangling terminals.",
+                    "description": "Global label only appears once in the schematic",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "Global Label 'K01'",
+                            "pos": {
+                                "x": 501.65,
+                                "y": 195.58
+                            },
+                            "uuid": "fa938fe1-4d29-5e8e-a9a0-b2fbf92be635"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                },
+                {
+                    "comment": "K03 names an intentionally unique wired net. Native pins D4.1, R4.1. Preserve global net identity and no dangling terminals.",
+                    "description": "Global label only appears once in the schematic",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "Global Label 'K03'",
+                            "pos": {
+                                "x": 501.65,
+                                "y": 203.2
+                            },
+                            "uuid": "ebeefa73-37c1-5550-9ec4-a5bc1f479f50"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                },
+                {
+                    "comment": "K28 names an intentionally unique wired net. Native pins D29.1, R40.1. Preserve global net identity and no dangling terminals.",
+                    "description": "Global label only appears once in the schematic",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "Global Label 'K28'",
+                            "pos": {
+                                "x": 501.65,
+                                "y": 210.82
+                            },
+                            "uuid": "f07b7587-4f62-578d-9a29-d75bfad1eb71"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                },
+                {
+                    "comment": "K05 names an intentionally unique wired net. Native pins D6.1, R6.1. Preserve global net identity and no dangling terminals.",
+                    "description": "Global label only appears once in the schematic",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "Global Label 'K05'",
+                            "pos": {
+                                "x": 501.65,
+                                "y": 218.44
+                            },
+                            "uuid": "2d16ebc6-83c3-5a5a-9377-071d4ad07e83"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                },
+                {
+                    "comment": "K14 names an intentionally unique wired net. Native pins D15.1, R15.1. Preserve global net identity and no dangling terminals.",
+                    "description": "Global label only appears once in the schematic",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "Global Label 'K14'",
+                            "pos": {
+                                "x": 501.65,
+                                "y": 226.06
+                            },
+                            "uuid": "c2b22ba7-5d01-5cbd-96a4-b4d39fec8973"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                },
+                {
+                    "comment": "K13 names an intentionally unique wired net. Native pins D14.1, R14.1. Preserve global net identity and no dangling terminals.",
+                    "description": "Global label only appears once in the schematic",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "Global Label 'K13'",
+                            "pos": {
+                                "x": 501.65,
+                                "y": 233.68
+                            },
+                            "uuid": "33294b7b-4fe2-5db5-b812-969e680c2c48"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                },
+                {
+                    "comment": "K10 names an intentionally unique wired net. Native pins D11.1, R11.1. Preserve global net identity and no dangling terminals.",
+                    "description": "Global label only appears once in the schematic",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "Global Label 'K10'",
+                            "pos": {
+                                "x": 501.65,
+                                "y": 279.4
+                            },
+                            "uuid": "a7e2d699-1a0f-5b17-8968-7777215160bf"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                },
+                {
+                    "comment": "K27 names an intentionally unique wired net. Native pins D28.2, R39.1. Preserve global net identity and no dangling terminals.",
+                    "description": "Global label only appears once in the schematic",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "Global Label 'K27'",
+                            "pos": {
+                                "x": 501.65,
+                                "y": 287.02
+                            },
+                            "uuid": "4f2fe1c9-30d7-5682-abef-7dd668571f0a"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                },
+                {
+                    "comment": "K20 names an intentionally unique wired net. Native pins D21.1, R32.1. Preserve global net identity and no dangling terminals.",
+                    "description": "Global label only appears once in the schematic",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "Global Label 'K20'",
+                            "pos": {
+                                "x": 501.65,
+                                "y": 294.64
+                            },
+                            "uuid": "0fb895dd-0566-5724-a420-b8b4b866011a"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                },
+                {
+                    "comment": "K39 names an intentionally unique wired net. Native pins D40.1, R51.1. Preserve global net identity and no dangling terminals.",
+                    "description": "Global label only appears once in the schematic",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "Global Label 'K39'",
+                            "pos": {
+                                "x": 501.65,
+                                "y": 302.26
+                            },
+                            "uuid": "6e9eb967-c9e8-5e6b-9621-201b9f0a69e1"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                },
+                {
+                    "comment": "K34 names an intentionally unique wired net. Native pins D35.1, R46.1. Preserve global net identity and no dangling terminals.",
+                    "description": "Global label only appears once in the schematic",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "Global Label 'K34'",
+                            "pos": {
+                                "x": 501.65,
+                                "y": 309.88
+                            },
+                            "uuid": "6dc5833f-beda-55b8-a7d8-97a94056e13b"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                },
+                {
+                    "comment": "K30 names an intentionally unique wired net. Native pins D31.2, R42.1. Preserve global net identity and no dangling terminals.",
+                    "description": "Global label only appears once in the schematic",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "Global Label 'K30'",
+                            "pos": {
+                                "x": 501.65,
+                                "y": 317.5
+                            },
+                            "uuid": "c625dc4e-0d56-5a6e-89c6-845a94e2b66e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                },
+                {
+                    "comment": "K31 names an intentionally unique wired net. Native pins D32.1, R43.1. Preserve global net identity and no dangling terminals.",
+                    "description": "Global label only appears once in the schematic",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "Global Label 'K31'",
+                            "pos": {
+                                "x": 501.65,
+                                "y": 325.12
+                            },
+                            "uuid": "d726ef8d-79fb-5723-ac72-d1e4d5e36875"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                },
+                {
+                    "comment": "K32 names an intentionally unique wired net. Native pins D33.1, R44.1. Preserve global net identity and no dangling terminals.",
+                    "description": "Global label only appears once in the schematic",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "Global Label 'K32'",
+                            "pos": {
+                                "x": 501.65,
+                                "y": 332.74
+                            },
+                            "uuid": "a44a3725-59a0-5a5f-b26d-47045a73360d"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                }
+            ]
+        },
+        {
+            "path": "/Passive NFC/",
+            "uuid_path": "/71e846e5-8fab-5767-90c9-404a7aceb206/1a2afc4b-c659-5af2-a455-379818d1b5bd",
+            "violations": []
+        },
+        {
+            "path": "/Sealed single-cell power and charging/",
+            "uuid_path": "/71e846e5-8fab-5767-90c9-404a7aceb206/2fdf3302-1967-5d0d-be71-4689eb562847",
+            "violations": []
+        },
+        {
+            "path": "/LED 48 output serial chain/",
+            "uuid_path": "/71e846e5-8fab-5767-90c9-404a7aceb206/68522db1-8ee9-59b1-bdf1-fe5ff85a5905",
+            "violations": []
+        },
+        {
+            "path": "/Added 16 independent lamps/",
+            "uuid_path": "/71e846e5-8fab-5767-90c9-404a7aceb206/0ce6521e-19f7-56dd-8cf1-5ba5785689d2",
+            "violations": []
+        }
+    ],
+    "source": "AeroLights.kicad_sch"
+}

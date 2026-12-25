@@ -1,0 +1,4 @@
+# Preserve exact source bytes documented by SOURCE_MANIFEST.json.
+* -text
+*.step -diff
+*.stl binary

@@ -1,0 +1,271 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-25T05:41:16",
+    "ignored_checks": [],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.9",
+    "schematic_parity": [],
+    "source": "AeroLights.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "comment": "TP8: Bare copper electrical test access; not a mounted body and no SMT/PTH component to place.",
+            "description": "Footprint has no courtyard defined",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "Footprint TP8",
+                    "pos": {
+                        "x": 13.8,
+                        "y": 23.1
+                    },
+                    "uuid": "01ef1536-1563-4006-b2a9-6089dcd72237"
+                }
+            ],
+            "severity": "warning",
+            "type": "missing_courtyard"
+        },
+        {
+            "comment": "TP6: Bare copper electrical test access; not a mounted body and no SMT/PTH component to place.",
+            "description": "Footprint has no courtyard defined",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "Footprint TP6",
+                    "pos": {
+                        "x": 14.925,
+                        "y": 26.52369
+                    },
+                    "uuid": "5acaeac9-cccc-4e79-a22b-ed93127007d6"
+                }
+            ],
+            "severity": "warning",
+            "type": "missing_courtyard"
+        },
+        {
+            "comment": "TP2: Bare copper electrical test access; not a mounted body and no SMT/PTH component to place.",
+            "description": "Footprint has no courtyard defined",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "Footprint TP2",
+                    "pos": {
+                        "x": 13.2,
+                        "y": 24.8
+                    },
+                    "uuid": "5db9ee32-c6bf-4eda-8f78-2f19e96124f4"
+                }
+            ],
+            "severity": "warning",
+            "type": "missing_courtyard"
+        },
+        {
+            "comment": "TP1: Bare copper electrical test access; not a mounted body and no SMT/PTH component to place.",
+            "description": "Footprint has no courtyard defined",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "Footprint TP1",
+                    "pos": {
+                        "x": 21.0,
+                        "y": 37.5
+                    },
+                    "uuid": "834acc5f-3bcf-4408-9e29-5709e12e3b08"
+                }
+            ],
+            "severity": "warning",
+            "type": "missing_courtyard"
+        },
+        {
+            "comment": "ANT1: PCB copper-only printed antenna/inductor (no mounted body and no SMT); physical conductor/keepout independently verified.",
+            "description": "Footprint has no courtyard defined",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "Footprint ANT1",
+                    "pos": {
+                        "x": 7.43258,
+                        "y": 38.13587
+                    },
+                    "uuid": "a37c7fea-67fe-46c1-a3b4-a5aeed1e3af3"
+                }
+            ],
+            "severity": "warning",
+            "type": "missing_courtyard"
+        },
+        {
+            "comment": "TP7: Bare copper electrical test access; not a mounted body and no SMT/PTH component to place.",
+            "description": "Footprint has no courtyard defined",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "Footprint TP7",
+                    "pos": {
+                        "x": 15.05,
+                        "y": 24.78
+                    },
+                    "uuid": "d3378b84-81cf-4cb2-8dd0-b840493079db"
+                }
+            ],
+            "severity": "warning",
+            "type": "missing_courtyard"
+        },
+        {
+            "comment": "L5: PCB copper-only printed antenna/inductor (no mounted body and no SMT); physical conductor/keepout independently verified.",
+            "description": "Footprint has no courtyard defined",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "Footprint L5",
+                    "pos": {
+                        "x": 17.955,
+                        "y": 15.45
+                    },
+                    "uuid": "dd0f2b47-8128-5664-9e64-c7ee80ce184d"
+                }
+            ],
+            "severity": "warning",
+            "type": "missing_courtyard"
+        },
+        {
+            "comment": "TP4: Bare copper electrical test access; not a mounted body and no SMT/PTH component to place.",
+            "description": "Footprint has no courtyard defined",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "Footprint TP4",
+                    "pos": {
+                        "x": 24.0,
+                        "y": 22.7
+                    },
+                    "uuid": "f8192a51-b95e-402f-8ea1-d18c830cc4a9"
+                }
+            ],
+            "severity": "warning",
+            "type": "missing_courtyard"
+        },
+        {
+            "comment": "TP3: Bare copper electrical test access; not a mounted body and no SMT/PTH component to place.",
+            "description": "Footprint has no courtyard defined",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "Footprint TP3",
+                    "pos": {
+                        "x": 19.37,
+                        "y": 27.7
+                    },
+                    "uuid": "59d6ef4a-d971-43dd-8949-8da1c18577e3"
+                }
+            ],
+            "severity": "warning",
+            "type": "missing_courtyard"
+        },
+        {
+            "comment": "TP5: Bare copper electrical test access; not a mounted body and no SMT/PTH component to place.",
+            "description": "Footprint has no courtyard defined",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "Footprint TP5",
+                    "pos": {
+                        "x": 24.8,
+                        "y": 23.0
+                    },
+                    "uuid": "61060e0d-588d-4fcc-8d35-03c8f6b29cde"
+                }
+            ],
+            "severity": "warning",
+            "type": "missing_courtyard"
+        },
+        {
+            "comment": "SW1: Intentional mixed SMT contacts plus mechanical plated anchor slots/pins; actual fabrication and separate mixed-anchor order/CPL checked, preserve both pad technologies.",
+            "description": "Footprint component type doesn't match footprint pads (expected 'Through hole'; actual 'SMD')",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "Footprint SW1",
+                    "pos": {
+                        "x": 50.55,
+                        "y": 61.05
+                    },
+                    "uuid": "c51b8c0b-7187-4915-8719-2bd8da6ba392"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "comment": "J2: Intentional mixed SMT contacts plus mechanical plated anchor slots/pins; actual fabrication and separate mixed-anchor order/CPL checked, preserve both pad technologies.",
+            "description": "Footprint component type doesn't match footprint pads (expected 'Through hole'; actual 'SMD')",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "Footprint J2",
+                    "pos": {
+                        "x": 8.45,
+                        "y": 0.2
+                    },
+                    "uuid": "fd7d0bf0-c93e-5f9b-a26e-199fae42f1c6"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "comment": "Intentional SW1 mechanical-anchor-only common solder-mask opening, OEM circuit only signal pads 1 and 2; separate electrically unused mounting lands. Original copper/paste/PTH/opening coverage unaltered; new exposed area .0278974 mm2 FR4 only, actual zero newly exposed Cu and >=1.349mm from KEY/GND signal copper. Exact two native polygon/anchor UUIDs and actual collision marker only.",
+            "description": "Front solder mask aperture bridges items with different nets",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "Polygon of SW1 on F.Mask",
+                    "pos": {
+                        "x": 48.476,
+                        "y": 58.73
+                    },
+                    "uuid": "3678e151-b40f-505f-8ba7-4c7065042e4e"
+                },
+                {
+                    "description": "Pad 4 [unconnected-(SW1-MP4-Pad4)] of SW1 on F.Cu",
+                    "pos": {
+                        "x": 48.725,
+                        "y": 58.325
+                    },
+                    "uuid": "93a23224-139d-5f03-b402-f4d7a57bfd58"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "comment": "Intentional SW1 mechanical-anchor-only common solder-mask opening, OEM circuit only signal pads 1 and 2; separate electrically unused mounting lands. Original copper/paste/PTH/opening coverage unaltered; new exposed area .0278974 mm2 FR4 only, actual zero newly exposed Cu and >=1.349mm from KEY/GND signal copper. Exact two native polygon/anchor UUIDs and actual collision marker only.",
+            "description": "Front solder mask aperture bridges items with different nets",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "Polygon of SW1 on F.Mask",
+                    "pos": {
+                        "x": 53.016,
+                        "y": 58.73
+                    },
+                    "uuid": "c59585c5-0798-51d9-b425-d36d2f072176"
+                },
+                {
+                    "description": "Pad 3 [unconnected-(SW1-MP3-Pad3)] of SW1 on F.Cu",
+                    "pos": {
+                        "x": 52.375,
+                        "y": 58.325
+                    },
+                    "uuid": "44e2909e-902b-57b5-8b4f-b3af3a5d7b3c"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        }
+    ]
+}

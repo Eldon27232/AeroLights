@@ -1,0 +1,205 @@
+{
+  "frame_cuts": [],
+  "base_frame_layers": [
+    {
+      "wkt": "source/R90J_real_frame_base_00_0.wkt",
+      "z": [
+        -1.36,
+        -1.335
+      ]
+    },
+    {
+      "wkt": "source/R90J_real_frame_base_00_1.wkt",
+      "z": [
+        -1.335,
+        -1.315
+      ]
+    },
+    {
+      "wkt": "source/R90J_real_frame_base_01_0.wkt",
+      "z": [
+        -1.315,
+        0.155
+      ]
+    },
+    {
+      "wkt": "source/R90J_real_frame_base_01_1.wkt",
+      "z": [
+        0.155,
+        0.73
+      ]
+    },
+    {
+      "wkt": "source/R90J_real_frame_base_02_0.wkt",
+      "z": [
+        0.73,
+        0.875
+      ]
+    },
+    {
+      "wkt": "source/R90J_real_frame_base_03_0.wkt",
+      "z": [
+        0.875,
+        1.325
+      ]
+    },
+    {
+      "wkt": "source/R90J_real_frame_base_04_0.wkt",
+      "z": [
+        1.325,
+        1.43
+      ]
+    },
+    {
+      "wkt": "source/R90J_real_frame_base_05_0.wkt",
+      "z": [
+        1.43,
+        1.795
+      ]
+    },
+    {
+      "wkt": "source/R90J_real_frame_base_06_0.wkt",
+      "z": [
+        1.795,
+        1.875
+      ]
+    },
+    {
+      "wkt": "source/R90J_real_frame_base_07_0.wkt",
+      "z": [
+        1.875,
+        1.88
+      ]
+    },
+    {
+      "wkt": "source/R90J_real_frame_base_08_0.wkt",
+      "z": [
+        1.88,
+        1.895
+      ]
+    },
+    {
+      "wkt": "source/R90J_real_frame_base_08_1.wkt",
+      "z": [
+        1.895,
+        1.92
+      ]
+    }
+  ],
+  "extra_branches": [
+    [
+      {
+        "wkt": "source/extra_0_root.wkt",
+        "z": [
+          0.875,
+          1.795
+        ]
+      },
+      {
+        "wkt": "source/extra_0_tip.wkt",
+        "z": [
+          1.43,
+          1.88
+        ]
+      }
+    ],
+    [
+      {
+        "wkt": "source/extra_1_root.wkt",
+        "z": [
+          0.875,
+          1.795
+        ]
+      },
+      {
+        "wkt": "source/extra_1_tip.wkt",
+        "z": [
+          1.43,
+          1.88
+        ]
+      }
+    ]
+  ],
+  "wet": "source/R92T_same_continuous_opaque_wet_resin_new_short_top_perimeter.wkt",
+  "key_wet": "source/R93_ALPS_actual_static_wet_through_key_wall_Y61p00.wkt",
+  "key_act": "source/Stock_ALPS_actual_actuation_throat.wkt",
+  "key_actz": [
+    0.05749999999999997,
+    1.93
+  ],
+  "dam": "source/R92T_same_0p90_wall_0p90_height_USB_dam.wkt",
+  "keys": "source/R92T_same_four_actual_retention_keys_clipped_only_replaced_top_resin.wkt",
+  "late_4_core_install_relief": {
+    "wkt": "source/core_true_actual_relief.wkt",
+    "z": [
+      -1.37,
+      0.73
+    ]
+  },
+  "R92_stop_extension": {
+    "wkt": "source/R92A_same_original_frame_new_1p0_stop_rooted_candidates.wkt",
+    "z": [
+      0.7074999999999999,
+      1.5575
+    ]
+  },
+  "R92_tip_extensions": [],
+  "R92_free_tip_print_reform_cut": {
+    "wkt": "source/R92T_remove_7_true_0p5_free_old_tips_keep_all_roots.wkt",
+    "z": [
+      1.3825,
+      1.88
+    ]
+  },
+  "R92_dam_z": [
+    1.02,
+    1.92
+  ],
+  "R92_whole_frame_local_adds": [
+    {
+      "wkt": "source/R92T_same_ALPS_0p82_outer_flanks.wkt",
+      "z": [
+        -1.36,
+        0.73
+      ]
+    },
+    {
+      "wkt": "source/R92T2_existing_six_shoulder_full_root_raise_0p8725.wkt",
+      "z": [
+        0.7075,
+        1.58
+      ]
+    },
+    {
+      "wkt": "source/R92T3_close_true_0p45_internal_shoulder_web_at_right_lower.wkt",
+      "z": [
+        0.7075,
+        1.58
+      ]
+    },
+    {
+      "wkt": "source/R93_ALPS_actual_same_frame_two_0p82_lower_rooted_flanks.wkt",
+      "z": [
+        -1.36,
+        1.92
+      ]
+    }
+  ],
+  "R92_extra_cap_cuts": [
+    {
+      "wkt": "source/R92T2_remove_actual_remaining_narrow_high_caps_above_root.wkt",
+      "z": [
+        1.795,
+        1.88
+      ]
+    },
+    {
+      "wkt": "source/R93_ALPS_actual_static_wall_local_cut.wkt",
+      "z": [
+        -1.36,
+        1.92
+      ]
+    }
+  ],
+  "frame_reference_STEP_sha": "8816317e3bba9a383dca43ab5c36ca0c213542a07b284511cb9965b050b85166"
+}

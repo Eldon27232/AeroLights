@@ -1,0 +1,2 @@
+﻿位号,型号,华秋编码,封装,PosX_mm,PosY_mm,Rot_deg,Side,实际工序,机械基准,release_status
+J1,UFX023540,BATTERY_POSTINSTALL,AL:R89_CELL_WIRE_2P,74.5,-54.1,0,top,CUSTOMER_BATTERY_POSTINSTALL,KiCad native pose,CONDITIONAL_NOT_FOR_FAB

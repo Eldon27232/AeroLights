@@ -1,0 +1,39 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-25T05:41:12",
+    "ignored_checks": [],
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "10.0.9",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/71e846e5-8fab-5767-90c9-404a7aceb206",
+            "violations": []
+        },
+        {
+            "path": "/Passive NFC/",
+            "uuid_path": "/71e846e5-8fab-5767-90c9-404a7aceb206/1a2afc4b-c659-5af2-a455-379818d1b5bd",
+            "violations": []
+        },
+        {
+            "path": "/Sealed single-cell power and charging/",
+            "uuid_path": "/71e846e5-8fab-5767-90c9-404a7aceb206/2fdf3302-1967-5d0d-be71-4689eb562847",
+            "violations": []
+        },
+        {
+            "path": "/LED 48 output serial chain/",
+            "uuid_path": "/71e846e5-8fab-5767-90c9-404a7aceb206/68522db1-8ee9-59b1-bdf1-fe5ff85a5905",
+            "violations": []
+        },
+        {
+            "path": "/Added 16 independent lamps/",
+            "uuid_path": "/71e846e5-8fab-5767-90c9-404a7aceb206/0ce6521e-19f7-56dd-8cf1-5ba5785689d2",
+            "violations": []
+        }
+    ],
+    "source": "AeroLights.kicad_sch"
+}
